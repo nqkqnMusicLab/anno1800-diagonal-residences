@@ -43,6 +43,11 @@ Known issues:
 
 ## Changes
 
+### 1.10.3
+
+- Move Diagonal Residences into its own repository.
+- Bundle pinned releases of diagonal ornaments and shared city decals.
+
 ### 1.10
 
 - 1.10.2: Fixed missing pavement beneath narrow residences.
