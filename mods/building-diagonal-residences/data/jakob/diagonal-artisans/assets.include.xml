@@ -44,9 +44,6 @@
             <Item><Filename>data/jakob/diagonal-artisans/t3diagsmallB.cfg</Filename></Item>
             <Item><Filename>data/jakob/diagonal-artisans/t3diagsmallC.cfg</Filename></Item>
             <Item><Filename>data/jakob/diagonal-artisans/t3diagsmallD.cfg</Filename></Item>
-            <Item><Filename>data/jakob/diagonal-artisans/t3diagsmallE.cfg</Filename></Item>
-            <Item><Filename>data/jakob/diagonal-artisans/t3diagsmallEb.cfg</Filename></Item>
-            <Item><Filename>data/jakob/diagonal-artisans/t3diagsmallEc.cfg</Filename></Item>
           </Variations>
         <Skins>
             <SkinList>
@@ -263,15 +260,6 @@
                 <Item>
                   <FileName>data/jakob/diagonal-artisans/skins/2146009617/estate04.cfg</FileName>
                 </Item>
-                <Item>
-                  <FileName>data/jakob/diagonal-artisans/skins/2146009617/estate01.cfg</FileName>
-                </Item>
-                <Item>
-                  <FileName>data/jakob/diagonal-artisans/skins/2146009617/estate02.cfg</FileName>
-                </Item>
-                <Item>
-                  <FileName>data/jakob/diagonal-artisans/skins/2146009617/estate02.cfg</FileName>
-                </Item>
               </SkinVariations>
               <SkinCategoryDescription>5757</SkinCategoryDescription>
             </Skin>
@@ -306,15 +294,6 @@
                 </Item>
                 <Item>
                   <FileName>data/jakob/diagonal-artisans/skins/2146009618/estate04.cfg</FileName>
-                </Item>
-                <Item>
-                  <FileName>data/jakob/diagonal-artisans/skins/2146009618/estate01.cfg</FileName>
-                </Item>
-                <Item>
-                  <FileName>data/jakob/diagonal-artisans/skins/2146009618/estate02.cfg</FileName>
-                </Item>
-                <Item>
-                  <FileName>data/jakob/diagonal-artisans/skins/2146009618/estate02.cfg</FileName>
                 </Item>
               </SkinVariations>
               <SkinCategoryDescription>5757</SkinCategoryDescription>
@@ -351,15 +330,6 @@
                 <Item>
                   <FileName>data/jakob/diagonal-artisans/skins/2146009619/estate04.cfg</FileName>
                 </Item>
-                <Item>
-                  <FileName>data/jakob/diagonal-artisans/skins/2146009619/estate01.cfg</FileName>
-                </Item>
-                <Item>
-                  <FileName>data/jakob/diagonal-artisans/skins/2146009619/estate02.cfg</FileName>
-                </Item>
-                <Item>
-                  <FileName>data/jakob/diagonal-artisans/skins/2146009619/estate02.cfg</FileName>
-                </Item>
               </SkinVariations>
               <SkinCategoryDescription>5757</SkinCategoryDescription>
             </Skin>
@@ -395,15 +365,6 @@
                 <Item>
                   <FileName>data/jakob/diagonal-artisans/skins/2146009620/estate04.cfg</FileName>
                 </Item>
-                <Item>
-                  <FileName>data/jakob/diagonal-artisans/skins/2146009620/estate01.cfg</FileName>
-                </Item>
-                <Item>
-                  <FileName>data/jakob/diagonal-artisans/skins/2146009620/estate02.cfg</FileName>
-                </Item>
-                <Item>
-                  <FileName>data/jakob/diagonal-artisans/skins/2146009620/estate02.cfg</FileName>
-                </Item>
               </SkinVariations>
               <SkinCategoryDescription>5757</SkinCategoryDescription>
             </Skin>
@@ -438,15 +399,6 @@
                 </Item>
                 <Item>
                   <FileName>data/jakob/diagonal-artisans/skins/2146009621/estate04.cfg</FileName>
-                </Item>
-                <Item>
-                  <FileName>data/jakob/diagonal-artisans/skins/2146009621/estate01.cfg</FileName>
-                </Item>
-                <Item>
-                  <FileName>data/jakob/diagonal-artisans/skins/2146009621/estate02.cfg</FileName>
-                </Item>
-                <Item>
-                  <FileName>data/jakob/diagonal-artisans/skins/2146009621/estate02.cfg</FileName>
                 </Item>
               </SkinVariations>
               <SkinCategoryDescription>5757</SkinCategoryDescription>
@@ -484,15 +436,6 @@
             <Item>
               <FileName>data/jakob/diagonal-artisans/skins/2146009902/estate04.cfg</FileName>
             </Item>
-            <Item>
-              <FileName>data/jakob/diagonal-artisans/skins/2146009902/estate01.cfg</FileName>
-            </Item>
-            <Item>
-              <FileName>data/jakob/diagonal-artisans/skins/2146009902/estate02.cfg</FileName>
-            </Item>
-            <Item>
-              <FileName>data/jakob/diagonal-artisans/skins/2146009902/estate02.cfg</FileName>
-            </Item>
           </SkinVariations>
               <SkinCategoryDescription>2146008599</SkinCategoryDescription>
             </Skin>
@@ -528,15 +471,6 @@
             </Item>
             <Item>
               <FileName>data/jakob/diagonal-artisans/skins/2146009903/estate04.cfg</FileName>
-            </Item>
-            <Item>
-              <FileName>data/jakob/diagonal-artisans/skins/2146009903/estate01.cfg</FileName>
-            </Item>
-            <Item>
-              <FileName>data/jakob/diagonal-artisans/skins/2146009903/estate02.cfg</FileName>
-            </Item>
-            <Item>
-              <FileName>data/jakob/diagonal-artisans/skins/2146009903/estate02.cfg</FileName>
             </Item>
           </SkinVariations>
               <SkinCategoryDescription>2146008599</SkinCategoryDescription>

@@ -188,5 +188,152 @@
       <GUID>2146008599</GUID>
       <Text>Terraced Houses</Text>
     </Text>
+      <Text>
+          <GUID>1500010428</GUID>
+          <Text>Озелененая стена</Text> 
+        </Text>
+    <Text>
+          <GUID>1500010429</GUID>
+          <Text>Диагональное озеленение площади</Text>
+        </Text>
+    <Text>
+          <GUID>1500010431</GUID>
+          <Text>Диагональное озеленение на камне</Text>
+        </Text>
+    <Text>
+          <GUID>1500010432</GUID>
+          <Text>Зелень на камне</Text>
+        </Text>
+    <Text>
+          <GUID>1500011186</GUID>
+          <Text>Угловой вариант</Text>
+        </Text>
+    <Text>
+          <GUID>1500010433</GUID>
+          <Text>Диагональная дорожка</Text>
+        </Text>
+    <Text>
+          <GUID>1500010439</GUID>
+          <Text>Восьмиугольная дорожка</Text>
+        </Text>
+    <Text>
+          <GUID>1500010436</GUID>
+          <Text>Диагональное ограждение на площади</Text>
+        </Text>
+    <Text>
+          <GUID>1500010437</GUID>
+          <Text>Восьмигранный забор на площади</Text>
+        </Text>
+    <Text>
+          <GUID>1500010438</GUID>
+          <Text>Изогнутый забор на площади</Text>
+        </Text>
+    <Text>
+          <GUID>1500011180</GUID>
+          <Text>Диагональная ограда на камне</Text>
+        </Text>
+    <Text>
+          <GUID>1500011181</GUID>
+          <Text>Восьмигранный забор из камня</Text>
+        </Text>
+    <Text>
+          <GUID>1500011182</GUID>
+          <Text>Изогнутый забор на камне</Text>
+        </Text>
+    <Text>
+          <GUID>1500011183</GUID>
+          <Text>Диагональный забор на траве</Text>
+        </Text>
+    <Text>
+          <GUID>1500011184</GUID>
+          <Text>Восьмигранный забор на траве</Text>
+        </Text>
+    <Text>
+          <GUID>1500011185</GUID>
+          <Text>Изогнутый забор на траве</Text>
+        </Text>
+    <Text>
+          <GUID>1500011171</GUID>
+          <Text>Диагональные украшения</Text>
+        </Text>
+    <Text>
+          <GUID>1500011200</GUID>
+          <Text>[AssetData(1500010428) Text]</Text>
+        </Text>
+    <Text>
+          <GUID>1500011203</GUID>
+          <Text>[AssetData(1500010429) Text]</Text>
+        </Text>
+    <Text>
+          <GUID>1500011201</GUID>
+          <Text>[AssetData(1500010431) Text]</Text>
+        </Text>
+    <Text>
+          <GUID>1500011202</GUID>
+          <Text>[AssetData(1500010432) Text]</Text>
+        </Text>
+    <Text>
+          <GUID>1500011204</GUID>
+          <Text>[AssetData(1500011171) Text]</Text>
+        </Text>
+  </ModOp>
+  <!-- hidden legacy assets (Jakob save-compat) -->
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>1500010401</GUID>
+      <Text>Дом инженера (диагональный)</Text>
+    </Text>
+    <Text>
+      <GUID>1500010402</GUID>
+      <Text>Окончание диагонали</Text>
+    </Text>
+    <Text>
+      <GUID>1500011494</GUID>
+      <Text>Дом (диагональный)</Text>
+    </Text>
+    <Text>
+      <GUID>1500010426</GUID>
+      <Text>Устойчивость по сетке!</Text>
+    </Text>
+    <Text>
+      <GUID>1500010424</GUID>
+      <Text>Используйте [ShortcutManager ShortcutTooltip(changevariation)] для просмотра вариантов перед размещением. Если вы хотите изменить существующее здание, то нужно переместить его.</Text>
+    </Text>
+    <Text>
+      <GUID>1500010425</GUID>
+      <Text>Используйте этот орнамент, чтобы люди не проходили через углы диагонального здания. Требуется только если у вас есть диагональные стороны без соседних зданий.</Text>
+    </Text>
+    <Text>
+      <GUID>1500010415</GUID>
+      <Text>Дом (узкий)</Text>
+    </Text>
+    <Text>
+      <GUID>1500011350</GUID>
+      <Text>Дом (узкий)</Text>
+    </Text>
+    <Text>
+      <GUID>1500010306</GUID>
+      <Text>Зеленые крыши</Text>
+    </Text>
+    <Text>
+      <GUID>1500010307</GUID>
+      <Text>Из мода "City Variations".</Text>
+    </Text>
+    <Text>
+      <GUID>1500010310</GUID>
+      <Text>Тёмные крыши</Text>
+    </Text>
+    <Text>
+      <GUID>1500010318</GUID>
+      <Text>Красные крыши</Text>
+    </Text>
+    <Text>
+      <GUID>1500010319</GUID>
+      <Text>Темно-красные крыши</Text>
+    </Text>
+    <Text>
+      <GUID>1500011110</GUID>
+      <Text>Дом инвесторов (диагональный)</Text>
+    </Text>
   </ModOp>
 </ModOps>

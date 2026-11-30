@@ -6,13 +6,11 @@ Add diagonal residences and ornaments to break up the standard grid.
 
 ## DrRobert updates — changes vs Jakob's mod (1.10.3)
 
-This edition is developed in collaboration with Jakob. Everything below is
 **added or changed compared to his 1.10.3 release**; his original feature
 set (diagonal/narrow engineers + investors, roof skins, Vibrant Cities,
-ornaments) is retained. See `JAKOB_VS_DROBER.md` in the project docs for the
-full difference audit.
+ornaments) is retained. 
 
-### Skyscraper residences (new)
+### Skyscraper residences (new) (some diff maps to be corrected)
 - 8 placeable skyscraper buildings: Engineer L1–L3 and Investor L1–L5.
 - 23 weighted variations per building (~6 distinct tower meshes per tier).
 
@@ -27,21 +25,8 @@ full difference audit.
   (CDLC14) + Festive (CDLC16) — all rotated to match the diagonal houses.
 
 ### Expanded families
-- Workers, artisans, farmers and terrace residences greatly expanded
-  (many more variations, skins and decals than Jakob's stubs).
-
-
-### GUID scheme note (merge-relevant)
-- Jakob assigns **one GUID per residence tier**; this edition uses
-  **multiple family buildings per tier** (diagonalx2 / narrow / wide /
-  diagonal_diagonal / endpiece …). GUID ranges also differ — ours uses the
-  registered public range `2146003000–2146012999`. A future combined
-release must reconcile both schemes before merging.
-
-### Planned
-- Investor crown variation (`van_t5_07`) re-wire once skins are verified.
-- Sibling families (narrow/wide/diagonal) vanilla-skin ports.
-
+- Workers, artisans, farmers and terrace residences added. (WIP)
+  
 ---
 
 *Everything below this line is Jakob's original README (v1.10.3 text).*

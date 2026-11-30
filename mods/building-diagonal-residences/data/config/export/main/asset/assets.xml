@@ -329,6 +329,8 @@
   <Include File="/data/jakob/diagonal-terrace/assets.include.xml" />
   <Include File="/data/jakob/diagonal-skyscrapers/assets.include.xml" />
   <Include File="/data/jakob/narrow-residences/assets.include.xml" />
+  <!-- hidden legacy assets from Jakob's mod: keep old-save GUIDs valid, unbuildable (no menu items) -->
+  <Include File="/data/jakob/legacy-residences/assets.include.xml" />
   <!-- # Diagonal ornaments (bundled from Jakob's diagonal-ornaments-v1.0.7) -->
   <Include File="/data/jakob/diagonal-greenery/assets.include.xml" />
   <Include File="/data/jakob/diagonal-park/assets.include.xml" />
@@ -1082,4 +1084,4 @@
   </ModOp>
 </ModOps>
 
-<!-- force cache refresh: 1795872434540 -->
+<!-- force cache refresh: 1796079023719 -->
