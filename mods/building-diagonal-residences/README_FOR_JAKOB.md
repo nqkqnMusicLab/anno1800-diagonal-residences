@@ -51,6 +51,16 @@ mod with ours, not run both (90 shared GUIDs + a duplicated `shared-pools-and-de
 - Sibling families (narrow etc.) still use **your** custom skins — the
   vanilla skin ports only cover the x2 buildings so far.
 
+SIZE:
+
+| folder 					| size			| content causing size|
+|---|---|---|
+| `diagonal-skyscrapers` 	| **187.8 MB** 	| **149.9 MB is .dds** (189 files) — each tower ships ~4–5 texture sets (diff/norm/metal/base_diff) × LODs, ~2.2 MB per 1024–2048px DDS; ~13 MB per residence folder 
+| `diagonal-artisans` 		| 88.6 MB 		| 40 MB dds + 18 MB rdm meshes + 18 MB cfg + 8 MB fc |
+| `diagonal-workers` 		| 59.0 MB 		| 27 MB dds + 16 MB cfg + 11 MB fc |
+| `diagonal-engineers` 		| 33.7 MB 		|  ds |
+| `diagonal-farmers`		 | 14.1 MB 		| dds |
+| `diagonal-investors` 		| 13.1 MB | 	
 
 ## For the  merge
 - kept **our ModID** (`diagonal_residences_extended`) for now; you can switch any time
