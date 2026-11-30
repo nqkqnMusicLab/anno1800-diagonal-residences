@@ -2,6 +2,50 @@
 
 Add diagonal residences and ornaments to break up the standard grid.
 
+---
+
+## DrRobert updates — changes vs Jakob's mod (1.10.3)
+
+This edition is developed in collaboration with Jakob. Everything below is
+**added or changed compared to his 1.10.3 release**; his original feature
+set (diagonal/narrow engineers + investors, roof skins, Vibrant Cities,
+ornaments) is retained. See `JAKOB_VS_DROBER.md` in the project docs for the
+full difference audit.
+
+### Skyscraper residences (new)
+- 8 placeable skyscraper buildings: Engineer L1–L3 and Investor L1–L5.
+- 23 weighted variations per building (~6 distinct tower meshes per tier).
+
+### Vanilla house replacements (new)
+- Engineer + Investor **diagonalx2** buildings now roll 6/5 rotated vanilla
+  houses (−45°, shared diagonal ground decal) instead of placeholder
+  duplicates. Custom narrow/wide/diagonal designs remain as own buildings.
+
+### Vanilla cosmetic skins (new)
+- Engineer diagonalx2: Brick, Casino, Colourful (CDLC06) + Festive (CDLC16).
+- Investor diagonalx2: Brick, Casino, Colourful (CDLC06) + Steampunk
+  (CDLC14) + Festive (CDLC16) — all rotated to match the diagonal houses.
+
+### Expanded families
+- Workers, artisans, farmers and terrace residences greatly expanded
+  (many more variations, skins and decals than Jakob's stubs).
+
+
+### GUID scheme note (merge-relevant)
+- Jakob assigns **one GUID per residence tier**; this edition uses
+  **multiple family buildings per tier** (diagonalx2 / narrow / wide /
+  diagonal_diagonal / endpiece …). GUID ranges also differ — ours uses the
+  registered public range `2146003000–2146012999`. A future combined
+release must reconcile both schemes before merging.
+
+### Planned
+- Investor crown variation (`van_t5_07`) re-wire once skins are verified.
+- Sibling families (narrow/wide/diagonal) vanilla-skin ports.
+
+---
+
+*Everything below this line is Jakob's original README (v1.10.3 text).*
+
 ## Recommended Mods
 
 - `Electric Poles` changes poles and wires into more elegant versions that work well with diagonals.
@@ -22,8 +66,6 @@ Buildings are fully functional, but expect some visual and user experience oddit
 
 ### Ornaments
 
-Bundled from [City Variations](https://github.com/jakobharder/anno1800-city-variations); ornament sources remain there.
-
 - Diagonal enclosed greenery on plaza and stone pavement
 - Skins with diagonal and other corner variations for fences and park paths
 
@@ -43,15 +85,8 @@ Known issues:
 
 ## Changes
 
-### 1.10.3
-
-- Move Diagonal Residences into its own repository.
-- Bundle pinned releases of diagonal ornaments and shared city decals.
-
 ### 1.10
 
-- 1.10.2: Fixed missing pavement beneath narrow residences.
-- 1.10.2: Restored missing diagonal ornaments.
 - 1.10.1: Don't show Investor tab before Investors are unlocked
 - Allow direct construction of investors only with `Instant Residences` mod
 - Updated description

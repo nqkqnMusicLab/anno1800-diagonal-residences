@@ -1,33 +1,53 @@
 {
-  "Anno": 7,
-  "Version": "1.10.3",
-  "ModID": "jakob_diagonal_residences",
-  "ModioResourceId": 2816085,
+  "Version": "1.11.79",
+  "ModID": "diagonal_residences_extended",
   "ModDependencies": [
-    "https://github.com/anno-mods/shared-resources/releases/download/v10.7/shared-pools-and-definitions.zip"
+    "shared-pools-and-definitions"
   ],
   "LoadAfterIds": [
     "shared-pools-and-definitions",
     "[Ornamental] Red Tile Roof Building Variations GU16",
     "[Ornamental] Red Tile Roof Building Variations"
   ],
-  "DeprecateIds": [
-    "jakob_diagonal_residences_jje"
-  ],
-  "Development": {
-    "Bundle": [
-      "https://github.com/anno-mods/shared-jakob/releases/download/v4.9.4/decals-city-jakob.zip",
-      "https://github.com/jakobharder/anno1800-city-variations/releases/download/diagonal-ornaments-v1.0.7/Diagonal-Ornaments-1.0.7.zip"
-    ]
-  },
   "Category": {
-    "Chinese": "建筑",
-    "English": "Building"
+    "Chinese": "å»ºç­‘",
+    "English": "Building",
+    "French": "Building",
+    "German": "Building",
+    "Italian": "Building",
+    "Japanese": "Building",
+    "Korean": "Building",
+    "Polish": "Building",
+    "Russian": "Building",
+    "Spanish": "Building",
+    "Taiwanese": "Building"
   },
   "ModName": {
-    "Chinese": "对角住宅(Jakob)",
-    "English": "Diagonal Residences (Jakob)"
+    "Chinese": "å¯¹è§’ä½å®…(DrRobert & Jakob)",
+    "English": "Diagonal Residences (DrRobert & Jakob)",
+    "French": "Diagonal Residences (DrRobert & Jakob)",
+    "German": "Diagonal Residences (DrRobert & Jakob)",
+    "Italian": "Diagonal Residences (DrRobert & Jakob)",
+    "Japanese": "Diagonal Residences (DrRobert & Jakob)",
+    "Korean": "Diagonal Residences (DrRobert & Jakob)",
+    "Polish": "Diagonal Residences (DrRobert & Jakob)",
+    "Russian": "Diagonal Residences (DrRobert & Jakob)",
+    "Spanish": "Diagonal Residences (DrRobert & Jakob)",
+    "Taiwanese": "Diagonal Residences (DrRobert & Jakob)"
   },
-  "CreatorName": "Jakob",
-  "CreatorContact": "https://github.com/jakobharder/anno1800-diagonal-residences"
+  "CreatorName": "DrRobert & Jakob",
+  "CreatorContact": "https://github.com/jakobharder/anno-1800-jakobs-mods",
+  "Description": {
+    "English": "file::README.md",
+    "Chinese": "file::README.md",
+    "French": "file::README.md",
+    "German": "file::README.md",
+    "Italian": "file::README.md",
+    "Japanese": "file::README.md",
+    "Korean": "file::README.md",
+    "Polish": "file::README.md",
+    "Russian": "file::README.md",
+    "Spanish": "file::README.md",
+    "Taiwanese": "file::README.md"
+  }
 }

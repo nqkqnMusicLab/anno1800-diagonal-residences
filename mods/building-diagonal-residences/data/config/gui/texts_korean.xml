@@ -1,61 +1,192 @@
 <ModOps>
   <ModOp Type="add" Path="/TextExport/Texts">
     <Text>
-      <GUID>1500010401</GUID>
+      <GUID>2146008401</GUID>
       <Text>대각선 기술자 주택</Text>
     </Text>
     <Text>
-      <GUID>1500010402</GUID>
+      <GUID>2146008402</GUID>
       <Text>대각선 말단</Text>
     </Text>
     <Text>
-      <GUID>1500011494</GUID>
+      <GUID>2146009494</GUID>
       <Text>대각선 거주지</Text>
     </Text>
     <Text>
-      <GUID>1500010426</GUID>
+      <GUID>2146008426</GUID>
       <Text>격자에 저항하라!</Text>
     </Text>
     <Text>
-      <GUID>1500010424</GUID>
+      <GUID>2146008424</GUID>
       <Text>배치하기 전에 [ShortcutManager ShortcutTooltip(changevariation)]를 사용하여 변형을 순환하세요. 기존 건물을 변경하려면 이전해야 합니다.</Text>
     </Text>
     <Text>
-      <GUID>1500010425</GUID>
+      <GUID>2146008425</GUID>
       <Text>사람들이 대각선 건물의 모퉁이를 통과하는 것을 방지하려면 이 장식물을 사용하십시오. 이웃이 없는 대각선 측면이 있는 경우에만 필요합니다.</Text>
     </Text>
     <Text>
-      <GUID>1500010415</GUID>
+      <GUID>2146008415</GUID>
+      <Text>좁은 거주지</Text>
+    </Text>
+        <Text>
+      <GUID>2146009350</GUID>
       <Text>좁은 거주지</Text>
     </Text>
     <Text>
-      <GUID>1500011350</GUID>
-      <Text>좁은 거주지</Text>
+      <GUID>2146009420</GUID>
+      <Text>좁은 거주지 (Farmers)</Text>
     </Text>
+    <Text>
+      <GUID>2146009421</GUID>
+      <Text>좁은 거주지 (Workers)</Text>
+    </Text>
+    <Text>
+      <GUID>2146009422</GUID>
+      <Text>좁은 거주지 (Artisans)</Text>
+    </Text>
+
     <!-- skin names from skin collection -->
     <Text>
-      <GUID>1500010306</GUID>
+      <GUID>2146008306</GUID>
       <Text>초록 지붕</Text>
     </Text>
     <Text>
-      <GUID>1500010307</GUID>
+      <GUID>2146008307</GUID>
       <Text>'채색된 지붕, 거주지'로부터.</Text>
     </Text>
     <Text>
-      <GUID>1500010310</GUID>
+      <GUID>2146008310</GUID>
       <Text>검은 지붕</Text>
     </Text>
     <Text>
-      <GUID>1500010318</GUID>
+      <GUID>2146008318</GUID>
       <Text>빨간 지붕</Text>
     </Text>
     <Text>
-      <GUID>1500010319</GUID>
+      <GUID>2146008319</GUID>
       <Text>짙은 붉은 지붕</Text>
     </Text>
     <Text>
-      <GUID>1500011110</GUID>
+      <GUID>2146009110</GUID>
       <Text>대각선 투자가 주택</Text>
+    </Text>
+  
+    <!-- diagonal terrace skin names/descriptions (paintbrush) -->
+    <Text>
+      <GUID>2146008560</GUID>
+      <Text>Red roof, 2 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008561</GUID>
+      <Text>Red roof, 3 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008562</GUID>
+      <Text>Black roof, 2 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008563</GUID>
+      <Text>Black roof, 3 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008564</GUID>
+      <Text>Painted walls, 2 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008565</GUID>
+      <Text>Painted walls, 3 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008566</GUID>
+      <Text>Mixed skin, 4 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008567</GUID>
+      <Text>Blue roof, 4 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008568</GUID>
+      <Text>Brick wall, 4 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008569</GUID>
+      <Text>Green roof, 4 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008570</GUID>
+      <Text>Mixed skin, 3 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008571</GUID>
+      <Text>Blue roof, 3 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008572</GUID>
+      <Text>Brick wall, 3 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008573</GUID>
+      <Text>Green roof, 3 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008580</GUID>
+      <Text>Warm red rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008581</GUID>
+      <Text>Warm red rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008582</GUID>
+      <Text>Sleek dark rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008583</GUID>
+      <Text>Sleek dark rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008584</GUID>
+      <Text>Colorful painted facades.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008585</GUID>
+      <Text>Colorful painted facades.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008586</GUID>
+      <Text>A balanced mix of materials.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008587</GUID>
+      <Text>Cool blue rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008588</GUID>
+      <Text>Warm brick facades.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008589</GUID>
+      <Text>Fresh green rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008590</GUID>
+      <Text>A balanced mix of materials.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008591</GUID>
+      <Text>Cool blue rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008592</GUID>
+      <Text>Warm brick facades.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008593</GUID>
+      <Text>Fresh green rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008599</GUID>
+      <Text>Terraced Houses</Text>
     </Text>
   </ModOp>
 </ModOps>

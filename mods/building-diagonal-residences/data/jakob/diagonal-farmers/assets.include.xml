@@ -1,0 +1,555 @@
+<ModOps>
+  <!-- # Tier 1: Diagonal Farmer Residence - Family-Separated Building Assets -->
+  
+  <!-- diagonalx2 family -->
+      <ModOp Type="addNextSibling" GUID="1010343">
+    <!-- diagonalx2 farmer residence rebuilt on proven 5401 rotated-house pattern (no terrace neighbor system) -->
+    <Asset>
+      <BaseAssetGUID>1010343</BaseAssetGUID>
+      <Values>
+        <Standard>
+          <GUID>2146009401</GUID>
+          <Name>Diagonal Farmer - diagonalx2</Name>
+          <IconFilename>data/ui/jakob/icon_farmers_x2_diag.png</IconFilename>
+          <InfoDescription>2146008424</InfoDescription>
+        </Standard>
+        <Locked>
+          <DefaultLockedState>0</DefaultLockedState>
+        </Locked>
+        <Blocking>
+          <DeletePropsRadius>1</DeletePropsRadius>
+          <HidePropsRadius>1</HidePropsRadius>
+          <RemovePropsRadius>1</RemovePropsRadius>
+        </Blocking>
+        <Building>
+          <BuildModeRandomRotation>90</BuildModeRandomRotation>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+          <!-- change picking asset to this one to ease building -->
+          <PickingAsset>2146009401</PickingAsset>
+          <BuildingCategoryName>2146008426</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <!-- disable auto rotation / variation by neighbors (standalone rotated house, like working 5401) -->
+          <InfluencedByNeighbors>
+            <Item>
+              <Building>0</Building>
+            </Item>
+          </InfluencedByNeighbors>
+        </Building>
+        <Constructable>
+          <ConstructionMenuIcon>2146009401</ConstructionMenuIcon>
+        </Constructable>
+        <Upgradable>
+          <NextGUID>2146009402</NextGUID>
+        </Upgradable>
+        <Object>
+          <Variations>
+            <!-- DIAGNOSTIC: temporarily point all variations at the PROVEN standalone
+                 rotated-house cfg used by working 5401, to isolate whether the
+                 t1diagsmall*.cfg files are what make 6401 invisible. Revert to
+                 t1diagsmallA-E once root cause is confirmed. -->
+            <Item><Filename>data/jakob/diagonal-farmers/t1diagsmallA.cfg</Filename></Item>
+            <Item><Filename>data/jakob/diagonal-farmers/t1diagsmallB.cfg</Filename></Item>
+            <Item><Filename>data/jakob/diagonal-farmers/t1diagsmallC.cfg</Filename></Item>
+            <Item><Filename>data/jakob/diagonal-farmers/t1diagsmallD.cfg</Filename></Item>
+            <Item><Filename>data/jakob/diagonal-farmers/t1diagsmallE.cfg</Filename></Item>
+          </Variations>
+          <!-- empty SkinList: do NOT inherit vanilla 1010343 skins (their SkinVariations are
+               indexed to vanilla's variation count and mismatch our 5 -> invalid building) -->
+          <Skins>
+            <SkinList>
+              <Item><SkinAssetGuid>2146009300</SkinAssetGuid></Item>
+              <Item><SkinAssetGuid>2146009301</SkinAssetGuid></Item>
+              <Item><SkinAssetGuid>2146009302</SkinAssetGuid></Item>
+                          <Item><SkinAssetGuid>2146012800</SkinAssetGuid></Item>
+            </SkinList>
+          </Skins>
+        </Object>
+        <Audio />
+              <Residence7>
+          <!-- allow upgrade without a full house of residents (matches pre-split working combined buildings) -->
+          <ResidentsRequiredForUpgrade>0</ResidentsRequiredForUpgrade>
+        </Residence7>
+</Values>
+    </Asset>
+  </ModOp>
+  
+  <!-- diagonal_diagonal family -->
+  <ModOp Type="addNextSibling" GUID="1010343">
+    
+  </ModOp>
+  
+  <!-- diagonal_narrow family -->
+  <ModOp Type="addNextSibling" GUID="1010343">
+    <Asset>
+      <BaseAssetGUID>1010343</BaseAssetGUID>
+      <Values>
+        <Standard>
+          <GUID>2146008601</GUID>
+          <Name>Diagonal Farmer - diagonal_narrow</Name>
+          <IconFilename>data/ui/jakob/icon_farmers_narrow_diag.png</IconFilename>
+          <InfoDescription>2146008424</InfoDescription>
+        </Standard>
+        <Locked>
+          <DefaultLockedState>0</DefaultLockedState>
+        </Locked>
+        <Blocking>
+          <DeletePropsRadius>1</DeletePropsRadius>
+          <HidePropsRadius>1</HidePropsRadius>
+          <RemovePropsRadius>1</RemovePropsRadius>
+        </Blocking>
+        <Building>
+          <BuildModeRandomRotation>90</BuildModeRandomRotation>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+          <BuildingCategoryName>2146008426</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <PickingAsset>2146008601</PickingAsset>
+          <InfluencedByNeighbors>
+            <Item>
+              <Building>0</Building>
+            </Item>
+          </InfluencedByNeighbors>
+        </Building>
+        <Constructable>
+          <ConstructionMenuIcon>2146008601</ConstructionMenuIcon>
+        </Constructable>
+        <Upgradable>
+          <NextGUID>2146008602</NextGUID>
+        </Upgradable>
+        <Object>
+          <Variations>
+            <Item><Filename>data/jakob/diagonal-farmers/t1diagnarrowA.cfg</Filename></Item>
+          
+            <Item><Filename>data/jakob/diagonal-farmers/t1diagnarrow2A.cfg</Filename></Item>
+          <Item><Filename>data/jakob/diagonal-farmers/t1diagwideA.cfg</Filename></Item><Item><Filename>data/jakob/diagonal-farmers/t1diagwide2A.cfg</Filename></Item></Variations>
+          <Skins>
+            <SkinList>
+              <Item><SkinAssetGuid>2146009310</SkinAssetGuid></Item>
+              <Item><SkinAssetGuid>2146009311</SkinAssetGuid></Item>
+              <Item><SkinAssetGuid>2146009312</SkinAssetGuid></Item>
+            </SkinList>
+          </Skins>
+        </Object>
+        <FloorStackOwner>
+          <UpgradeTargetGUID>0</UpgradeTargetGUID>
+        </FloorStackOwner>
+        <Audio />
+              <Residence7>
+          <!-- allow upgrade without a full house of residents (matches pre-split working combined buildings) -->
+          <ResidentsRequiredForUpgrade>0</ResidentsRequiredForUpgrade>
+        </Residence7>
+</Values>
+    </Asset>
+  </ModOp>
+  
+    
+  <!-- diagonal_wide family -->
+  <ModOp Type="addNextSibling" GUID="1010343">
+    
+  </ModOp>
+  
+    
+  <!-- endpiece family -->
+  <ModOp Type="addNextSibling" GUID="1010343">
+    <!-- UNIFIED ENDPIECE: one GUID, 5 tier endpiece.cfg variations (decal-only ground pieces). Built on proven narrow template. -->
+    <Asset>
+      <BaseAssetGUID>1010343</BaseAssetGUID>
+      <Values>
+        <Standard>
+          <GUID>2146009001</GUID>
+          <Name>Diagonal Endpiece</Name>
+          <IconFilename>data/ui/jakob/icon_diagonal_endpiece.png</IconFilename>
+          <InfoDescription>2146008424</InfoDescription>
+        </Standard>
+        <Locked />
+        <Blocking>
+          <DeletePropsRadius>1</DeletePropsRadius>
+          <HidePropsRadius>1</HidePropsRadius>
+          <RemovePropsRadius>1</RemovePropsRadius>
+        </Blocking>
+        <Building>
+          <BuildModeRandomRotation>90</BuildModeRandomRotation>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+          <BuildingCategoryName>2146008426</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <PickingAsset>2146009001</PickingAsset>
+          <AllowChangeVariation>1</AllowChangeVariation>
+          <InfluencedByNeighbors>
+            <Item>
+              <Building>0</Building>
+            </Item>
+          </InfluencedByNeighbors>
+        </Building>
+        <Constructable>
+          <ConstructionMenuIcon>2146009001</ConstructionMenuIcon>
+        </Constructable>
+        <Upgradable>
+          <NextGUID>0</NextGUID>
+        </Upgradable>
+        <Residence7>
+          <ResidentsRequiredForUpgrade>0</ResidentsRequiredForUpgrade>
+        </Residence7>
+        <Object>
+          <Variations>
+            <Item><Filename>data/jakob/diagonal-farmers/endpiece.cfg</Filename></Item>
+            <Item><Filename>data/jakob/diagonal-workers/endpiece.cfg</Filename></Item>
+            <Item><Filename>data/jakob/diagonal-artisans/endpiece.cfg</Filename></Item>
+            <Item><Filename>data/jakob/diagonal-engineers/endpiece.cfg</Filename></Item>
+            <Item><Filename>data/jakob/diagonal-investors/main/endpiece.cfg</Filename></Item>
+          </Variations>
+          <Skins>
+            <SkinList>
+              <Item><SkinAssetGuid>2146009160</SkinAssetGuid></Item>
+              <Item><SkinAssetGuid>2146009161</SkinAssetGuid></Item>
+              <Item><SkinAssetGuid>2146009162</SkinAssetGuid></Item>
+              <Item><SkinAssetGuid>2146009163</SkinAssetGuid></Item>
+            </SkinList>
+          </Skins>
+        </Object>
+        <FloorStackOwner>
+          <UpgradeTargetGUID>0</UpgradeTargetGUID>
+        </FloorStackOwner>
+        <Audio />
+      </Values>
+    </Asset>
+<Asset>
+          <Template>Skin</Template>
+          <Values>
+            <Standard>
+              <GUID>2146009300</GUID>
+              <Name>Farmer Estate Skin 1</Name>
+              <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier01_brick.png</IconFilename>
+            </Standard>
+            <Skin>
+              <SkinName>728</SkinName>
+              <SkinDescription>729</SkinDescription>
+              <SkinVariations>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009300/estate01.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009300/estate02.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009300/estate03.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009300/estate04.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009300/estate01.cfg</FileName>
+                </Item>
+              </SkinVariations>
+              <SkinCategoryDescription>5757</SkinCategoryDescription>
+            </Skin>
+            <Locked>
+              <DefaultLockedState>0</DefaultLockedState>
+              <Scope>Account</Scope>
+              <VisibleWhenLocked>1</VisibleWhenLocked>
+            </Locked>
+            <Text />
+          </Values>
+        </Asset>
+<Asset>
+          <Template>Skin</Template>
+          <Values>
+            <Standard>
+              <GUID>2146009301</GUID>
+              <Name>Farmer Estate Skin 2</Name>
+              <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier01_brick.png</IconFilename>
+            </Standard>
+            <Skin>
+              <SkinName>728</SkinName>
+              <SkinDescription>729</SkinDescription>
+              <SkinVariations>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009301/estate01.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009301/estate02.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009301/estate03.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009301/estate04.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009301/estate01.cfg</FileName>
+                </Item>
+              </SkinVariations>
+              <SkinCategoryDescription>5757</SkinCategoryDescription>
+            </Skin>
+            <Locked>
+              <DefaultLockedState>0</DefaultLockedState>
+              <Scope>Account</Scope>
+              <VisibleWhenLocked>1</VisibleWhenLocked>
+            </Locked>
+            <Text />
+          </Values>
+        </Asset>
+<Asset>
+          <Template>Skin</Template>
+          <Values>
+            <Standard>
+              <GUID>2146009302</GUID>
+              <Name>Farmer Estate Skin 3</Name>
+              <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier01_brick.png</IconFilename>
+            </Standard>
+            <Skin>
+              <SkinName>728</SkinName>
+              <SkinDescription>729</SkinDescription>
+              <SkinVariations>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009302/estate01.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009302/estate02.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009302/estate03.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009302/estate04.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009302/estate01.cfg</FileName>
+                </Item>
+              </SkinVariations>
+              <SkinCategoryDescription>5757</SkinCategoryDescription>
+            </Skin>
+            <Locked>
+              <DefaultLockedState>0</DefaultLockedState>
+              <Scope>Account</Scope>
+              <VisibleWhenLocked>1</VisibleWhenLocked>
+            </Locked>
+            <Text />
+          </Values>
+        </Asset>
+<Asset>
+          <Template>Skin</Template>
+          <Values>
+            <Standard>
+              <GUID>2146009303</GUID>
+              <Name>Farmer Estate Skin 4</Name>
+              <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier01_brick.png</IconFilename>
+            </Standard>
+            <Skin>
+              <SkinName>728</SkinName>
+              <SkinDescription>729</SkinDescription>
+              <SkinVariations>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009303/estate01.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009303/estate02.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009303/estate03.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009303/estate04.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009303/estate01.cfg</FileName>
+                </Item>
+              </SkinVariations>
+              <SkinCategoryDescription>5757</SkinCategoryDescription>
+            </Skin>
+            <Locked>
+              <DefaultLockedState>0</DefaultLockedState>
+              <Scope>Account</Scope>
+              <VisibleWhenLocked>1</VisibleWhenLocked>
+            </Locked>
+            <Text />
+          </Values>
+        </Asset>
+  </ModOp
+  >
+  
+  <!-- # Feedback / Neighbor / Upgrade registration -->
+  <Group>
+    <!-- add neighbor influences for all Farmer families -->
+    <ModOp Type="add" GUID="1010343,1010344" Path="/Values/Building/InfluencedByNeighbors" AllowNoMatch="1">
+      <Item>
+        <Building>2146009401</Building>
+      </Item>
+      
+      <Item>
+        <Building>2146008601</Building>
+      </Item>
+      
+      <Item>
+        <Building>2146009001</Building>
+      </Item>
+    </ModOp>
+    <!-- add spawn feedback for all Farmer families -->
+    <ModOp Type="add" GUID="2001091" Path="/Values/FeedbackBuildingGroup/Buildings">
+      <Item>
+        <Building>2146009401</Building>
+      </Item>
+      
+      <Item>
+        <Building>2146008601</Building>
+      </Item>
+      
+      <Item>
+        <Building>2146009001</Building>
+      </Item>
+    </ModOp>
+    <!-- add to neighbor feature for upgrade -->
+    <ModOp Type="add" GUID="7233"
+      Path="/Values/ResidenceUpgradeFeature/BuildingsExcludedFromDefaultVariationRule">
+      <Item>
+        <Building>2146009401</Building>
+      </Item>
+      
+      <Item>
+        <Building>2146008601</Building>
+      </Item>
+      
+      <Item>
+        <Building>2146009001</Building>
+      </Item>
+    </ModOp>
+  </Group>
+
+  <ModOp Type="addNextSibling" GUID="2146009401">
+    <!-- recolor skin "UI Test Farmer Tint" generated by make_recolor_skin.py -->
+    <Asset>
+      <Template>Skin</Template>
+      <Values>
+        <Standard>
+          <GUID>2146012800</GUID>
+          <Name>UI Test Farmer Tint</Name>
+        </Standard>
+        <Skin>
+          <SkinName>2146012801</SkinName>
+          <SkinDescription>2146012802</SkinDescription>
+          <SkinVariations>
+            <Item>
+              <FileName>data/jakob/diagonal-farmers/skins/ui_test_farmer_tint/t1diagsmallA.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/diagonal-farmers/skins/ui_test_farmer_tint/t1diagsmallB.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/diagonal-farmers/skins/ui_test_farmer_tint/t1diagsmallC.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/diagonal-farmers/skins/ui_test_farmer_tint/t1diagsmallD.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/diagonal-farmers/skins/ui_test_farmer_tint/t1diagsmallE.cfg</FileName>
+            </Item>
+          </SkinVariations>
+        </Skin>
+      </Values>
+    </Asset>
+  </ModOp>
+
+  <!-- auto-generated estate skins for diagonal/ narrow/ wide (auto_skin_gen.py) -->
+  <ModOp Type="addNextSibling" GUID="1010343">
+<Asset>
+  <Template>Skin</Template>
+  <Values>
+    <Standard>
+      <GUID>2146009310</GUID>
+      <Name>Farmer Estate Skin 1 Narrow</Name>
+              <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier01_brick.png</IconFilename>
+        </Standard>
+    <Skin>
+      <SkinName>728</SkinName>
+      <SkinDescription>729</SkinDescription>
+      <SkinVariations>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009310/t1diagnarrowA.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009310/t1diagnarrow2A.cfg</FileName>
+                </Item>
+      <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009314/t1diagwideA.cfg</FileName>
+                </Item><Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009314/t1diagwide2A.cfg</FileName>
+                </Item></SkinVariations>
+      <SkinCategoryDescription>5757</SkinCategoryDescription>
+    </Skin>
+    <Locked>
+      <DefaultLockedState>0</DefaultLockedState>
+      <Scope>Account</Scope>
+      <VisibleWhenLocked>1</VisibleWhenLocked>
+    </Locked>
+  </Values>
+</Asset>
+<Asset>
+  <Template>Skin</Template>
+  <Values>
+    <Standard>
+      <GUID>2146009311</GUID>
+      <Name>Farmer Estate Skin 2 Narrow</Name>
+              <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier01_brick.png</IconFilename>
+        </Standard>
+    <Skin>
+      <SkinName>728</SkinName>
+      <SkinDescription>729</SkinDescription>
+      <SkinVariations>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009311/t1diagnarrowA.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009311/t1diagnarrow2A.cfg</FileName>
+                </Item>
+      <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009315/t1diagwideA.cfg</FileName>
+                </Item><Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009315/t1diagwide2A.cfg</FileName>
+                </Item></SkinVariations>
+      <SkinCategoryDescription>5757</SkinCategoryDescription>
+    </Skin>
+    <Locked>
+      <DefaultLockedState>0</DefaultLockedState>
+      <Scope>Account</Scope>
+      <VisibleWhenLocked>1</VisibleWhenLocked>
+    </Locked>
+  </Values>
+</Asset>
+<Asset>
+  <Template>Skin</Template>
+  <Values>
+    <Standard>
+      <GUID>2146009312</GUID>
+      <Name>Farmer Estate Skin 3 Narrow</Name>
+              <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier01_brick.png</IconFilename>
+        </Standard>
+    <Skin>
+      <SkinName>728</SkinName>
+      <SkinDescription>729</SkinDescription>
+      <SkinVariations>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009312/t1diagnarrowA.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009312/t1diagnarrow2A.cfg</FileName>
+                </Item>
+      <Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009316/t1diagwideA.cfg</FileName>
+                </Item><Item>
+                  <FileName>data/jakob/diagonal-farmers/skins/2146009316/t1diagwide2A.cfg</FileName>
+                </Item></SkinVariations>
+      <SkinCategoryDescription>5757</SkinCategoryDescription>
+    </Skin>
+    <Locked>
+      <DefaultLockedState>0</DefaultLockedState>
+      <Scope>Account</Scope>
+      <VisibleWhenLocked>1</VisibleWhenLocked>
+    </Locked>
+  </Values>
+</Asset>
+
+
+
+
+
+
+  </ModOp>
+</ModOps>

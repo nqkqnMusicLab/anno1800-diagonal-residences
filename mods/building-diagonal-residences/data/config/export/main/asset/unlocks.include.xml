@@ -1,15 +1,204 @@
 <ModOps>
   <!-- # Normal Progression -->
+  <ModOp Type="addNextSibling" GUID="1010343">
+    <Asset>
+      <Template>FeatureUnlock</Template>
+      <Values>
+        <Standard>
+          <GUID>2146008102</GUID>
+          <Name>@ 1 Farmer built</Name>
+        </Standard>
+        <Trigger>
+          <TriggerCondition>
+            <Template>ConditionPlayerCounter</Template>
+            <Values>
+              <Condition />
+              <ConditionPlayerCounter>
+                <PlayerCounter>ObjectBuilt</PlayerCounter>
+                <Context>1010343</Context>
+                <CounterAmount>1</CounterAmount>
+              </ConditionPlayerCounter>
+            </Values>
+          </TriggerCondition>
+          <TriggerActions>
+            <Item>
+              <TriggerAction>
+                <Template>ActionUnlockAsset</Template>
+                <Values>
+                  <Action />
+                  <ActionUnlockAsset>
+                    <UnlockAssets>
+                      <Item>
+                        <Asset>2146008101</Asset>
+                      </Item>
+                                          <Item>
+                        <Asset>2146008601</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146009001</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009401</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146009420</Asset>
+                      </Item>
+</UnlockAssets>
+                  </ActionUnlockAsset>
+                </Values>
+              </TriggerAction>
+            </Item>
+          </TriggerActions>
+        </Trigger>
+        <TriggerSetup>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+  </ModOp>
+  <ModOp Type="addNextSibling" GUID="1010344">
+    <Asset>
+      <Template>FeatureUnlock</Template>
+      <Values>
+        <Standard>
+          <GUID>2146008202</GUID>
+          <Name>@ 1 Worker built</Name>
+        </Standard>
+        <Trigger>
+          <TriggerCondition>
+            <Template>ConditionPlayerCounter</Template>
+            <Values>
+              <Condition />
+              <ConditionPlayerCounter>
+                <PlayerCounter>ObjectBuilt</PlayerCounter>
+                <Context>1010344</Context>
+                <CounterAmount>1</CounterAmount>
+              </ConditionPlayerCounter>
+            </Values>
+          </TriggerCondition>
+          <TriggerActions>
+            <Item>
+              <TriggerAction>
+                <Template>ActionUnlockAsset</Template>
+                <Values>
+                  <Action />
+                  <ActionUnlockAsset>
+                    <UnlockAssets>
+                      <Item>
+                        <Asset>2146008201</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008501</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008502</Asset>
+                      </Item>
+                                          <Item>
+                        <Asset>2146008602</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146009002</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009402</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146009421</Asset>
+                      </Item>
+</UnlockAssets>
+                  </ActionUnlockAsset>
+                </Values>
+              </TriggerAction>
+            </Item>
+          </TriggerActions>
+        </Trigger>
+        <TriggerSetup>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+  </ModOp>
+  <ModOp Type="addNextSibling" GUID="1010345">
+    <Asset>
+      <Template>FeatureUnlock</Template>
+      <Values>
+        <Standard>
+          <GUID>2146008303</GUID>
+          <Name>@ 1 Artisan built</Name>
+        </Standard>
+        <Trigger>
+          <TriggerCondition>
+            <Template>ConditionPlayerCounter</Template>
+            <Values>
+              <Condition />
+              <ConditionPlayerCounter>
+                <PlayerCounter>ObjectBuilt</PlayerCounter>
+                <Context>1010345</Context>
+                <CounterAmount>1</CounterAmount>
+              </ConditionPlayerCounter>
+            </Values>
+          </TriggerCondition>
+          <TriggerActions>
+            <Item>
+              <TriggerAction>
+                <Template>ActionUnlockAsset</Template>
+                <Values>
+                  <Action />
+                  <ActionUnlockAsset>
+                    <UnlockAssets>
+                      <Item>
+                        <Asset>2146008301</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008302</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008503</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008504</Asset>
+                      </Item>
+                                          <Item>
+                        <Asset>2146008403</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008603</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146009003</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146009422</Asset>
+                      </Item>
+</UnlockAssets>
+                  </ActionUnlockAsset>
+                </Values>
+              </TriggerAction>
+            </Item>
+          </TriggerActions>
+        </Trigger>
+        <TriggerSetup>
+          <UsedBySecondParties>0</UsedBySecondParties>
+        </TriggerSetup>
+      </Values>
+    </Asset>
+  </ModOp>
   <ModOp Type="addNextSibling" GUID="1010346">
     <Asset>
       <Template>FeatureUnlock</Template>
       <Values>
         <Standard>
-          <GUID>1500011495</GUID>
-          <!-- <GUID>1500010427</GUID> -->
-          <!-- <GUID>1500010411</GUID> -->
-          <!-- <GUID>1500010422</GUID> -->
-          <!-- <GUID>1500010423</GUID> -->
+          <GUID>2146009495</GUID>
+          <!-- <GUID>2146008427</GUID> -->
+          <!-- <GUID>2146008411</GUID> -->
+          <!-- <GUID>2146008422</GUID> -->
+          <!-- <GUID>2146008423</GUID> -->
           <Name>@ 1 Engineer built</Name>
         </Standard>
         <Trigger>
@@ -33,15 +222,84 @@
                   <ActionUnlockAsset>
                     <UnlockAssets>
                       <Item>
-                        <Asset>1500010401</Asset>
+                        <Asset>2146008401</Asset>
                       </Item>
                       <Item>
-                        <Asset>1500010402</Asset>
+                        <Asset>2146012999</Asset>
                       </Item>
                       <Item>
-                        <Asset>1500011494</Asset>
+                        <Asset>2146008402</Asset>
                       </Item>
-                    </UnlockAssets>
+                      <Item>
+                        <Asset>2146009494</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008101</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008201</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008301</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008302</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008501</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008502</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008503</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008504</Asset>
+                      </Item>
+                                          <Item>
+                        <Asset>2146009201</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009202</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009203</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008601</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146009001</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009401</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146008602</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146009002</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009402</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146008403</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008603</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146009003</Asset>
+                      </Item>
+                      
+</UnlockAssets>
                   </ActionUnlockAsset>
                 </Values>
               </TriggerAction>
@@ -57,9 +315,9 @@
       <Template>FeatureUnlock</Template>
       <Values>
         <Standard>
-          <GUID>1500011119</GUID>
-          <!-- <GUID>1500011117</GUID> -->
-          <!-- <GUID>1500011118</GUID> -->
+          <GUID>2146009119</GUID>
+          <!-- <GUID>2146009117</GUID> -->
+          <!-- <GUID>2146009118</GUID> -->
           <Name>@ 1 Investor built</Name>
         </Standard>
         <Trigger>
@@ -83,9 +341,35 @@
                   <ActionUnlockAsset>
                     <UnlockAssets>
                       <Item>
-                        <Asset>1500011110</Asset>
+                        <Asset>2146009110</Asset>
                       </Item>
-                    </UnlockAssets>
+                                          <Item>
+                        <Asset>2146009204</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009205</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009206</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009207</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009208</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008405</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146008605</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146009005</Asset>
+                      </Item>
+</UnlockAssets>
                   </ActionUnlockAsset>
                 </Values>
               </TriggerAction>
@@ -101,7 +385,7 @@
       <Template>FeatureUnlock</Template>
       <Values>
         <Standard>
-          <GUID>1500011359</GUID>
+          <GUID>2146009359</GUID>
           <Name>@ 1 Engineer built</Name>
         </Standard>
         <Trigger>
@@ -125,9 +409,50 @@
                   <ActionUnlockAsset>
                     <UnlockAssets>
                       <Item>
-                        <Asset>1500010415</Asset>
+                        <Asset>2146008415</Asset>
                       </Item>
-                    </UnlockAssets>
+                                          <Item>
+                        <Asset>2146008601</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146009001</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009401</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146008602</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146009002</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009402</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146008403</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008603</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146009003</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146008404</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146008604</Asset>
+                      </Item>
+                      
+</UnlockAssets>
                   </ActionUnlockAsset>
                 </Values>
               </TriggerAction>
@@ -143,7 +468,7 @@
       <Template>FeatureUnlock</Template>
       <Values>
         <Standard>
-          <GUID>1500011351</GUID>
+          <GUID>2146009351</GUID>
           <Name>@ 1 Investor built</Name>
         </Standard>
         <Trigger>
@@ -167,9 +492,20 @@
                   <ActionUnlockAsset>
                     <UnlockAssets>
                       <Item>
-                        <Asset>1500011350</Asset>
+                        <Asset>2146009350</Asset>
                       </Item>
-                    </UnlockAssets>
+                                          <Item>
+                        <Asset>2146008405</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146008605</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146009005</Asset>
+                      </Item>
+</UnlockAssets>
                   </ActionUnlockAsset>
                 </Values>
               </TriggerAction>
@@ -189,8 +525,8 @@
       <Template>FeatureUnlock</Template>
       <Values>
         <Standard>
-          <GUID>1500011496</GUID>
-          <!-- <GUID>1500011363</GUID> -->
+          <GUID>2146009496</GUID>
+          <!-- <GUID>2146009363</GUID> -->
           <Name>@ Skyscraper Unlocked</Name>
         </Standard>
         <Trigger>
@@ -213,18 +549,103 @@
                   <ActionUnlockAsset>
                     <UnlockAssets>
                       <Item>
-                        <Asset>1500010401</Asset>
+                        <Asset>2146008401</Asset>
                       </Item>
                       <Item>
-                        <Asset>1500010402</Asset>
+                        <Asset>2146012999</Asset>
                       </Item>
                       <Item>
-                        <Asset>1500011494</Asset>
+                        <Asset>2146008402</Asset>
                       </Item>
                       <Item>
-                        <Asset>1500011110</Asset>
+                        <Asset>2146009494</Asset>
                       </Item>
-                    </UnlockAssets>
+                      <Item>
+                        <Asset>2146009110</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008101</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008201</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008301</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008302</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008501</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008502</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008503</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008504</Asset>
+                      </Item>
+                                          <Item>
+                        <Asset>2146009201</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009202</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009203</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009204</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009205</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009206</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009207</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009208</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008405</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146008605</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146009005</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009420</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009421</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009422</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008415</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009350</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008404</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146008604</Asset>
+                      </Item>
+                      
+</UnlockAssets>
                   </ActionUnlockAsset>
                 </Values>
               </TriggerAction>
@@ -240,7 +661,7 @@
       <Template>FeatureUnlock</Template>
       <Values>
         <Standard>
-          <GUID>1500011364</GUID>
+          <GUID>2146009364</GUID>
           <Name>@ Skyscraper Unlocked</Name>
         </Standard>
         <Trigger>
@@ -263,12 +684,31 @@
                   <ActionUnlockAsset>
                     <UnlockAssets>
                       <Item>
-                        <Asset>1500010415</Asset>
+                        <Asset>2146008415</Asset>
                       </Item>
                       <Item>
-                        <Asset>1500011350</Asset>
+                        <Asset>2146009350</Asset>
                       </Item>
-                    </UnlockAssets>
+                                          <Item>
+                        <Asset>2146008405</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146008605</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146009005</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008404</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146008604</Asset>
+                      </Item>
+                      
+</UnlockAssets>
                   </ActionUnlockAsset>
                 </Values>
               </TriggerAction>
@@ -288,8 +728,8 @@
       <Template>FeatureUnlock</Template>
       <Values>
         <Standard>
-          <GUID>1500011497</GUID>
-          <!-- <GUID>1500011367</GUID> -->
+          <GUID>2146009497</GUID>
+          <!-- <GUID>2146009367</GUID> -->
           <Name>Creative Mode</Name>
         </Standard>
         <Trigger>
@@ -309,18 +749,69 @@
                   <ActionUnlockAsset>
                     <UnlockAssets>
                       <Item>
-                        <Asset>1500010401</Asset>
+                        <Asset>2146008401</Asset>
                       </Item>
                       <Item>
-                        <Asset>1500010402</Asset>
+                        <Asset>2146012999</Asset>
                       </Item>
                       <Item>
-                        <Asset>1500011494</Asset>
+                        <Asset>2146008402</Asset>
                       </Item>
                       <Item>
-                        <Asset>1500011110</Asset>
+                        <Asset>2146009494</Asset>
                       </Item>
-                    </UnlockAssets>
+                      <Item>
+                        <Asset>2146009110</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008101</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008201</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008301</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008302</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008501</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008502</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008503</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008504</Asset>
+                      </Item>
+                                          <Item>
+                        <Asset>2146009201</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009202</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009203</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009204</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009205</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009206</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009207</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009208</Asset>
+                      </Item>
+</UnlockAssets>
                   </ActionUnlockAsset>
                 </Values>
               </TriggerAction>
@@ -336,7 +827,7 @@
       <Template>FeatureUnlock</Template>
       <Values>
         <Standard>
-          <GUID>1500011368</GUID>
+          <GUID>2146009368</GUID>
           <Name>Creative Mode</Name>
         </Standard>
         <Trigger>
@@ -356,12 +847,29 @@
                   <ActionUnlockAsset>
                     <UnlockAssets>
                       <Item>
-                        <Asset>1500010415</Asset>
+                        <Asset>2146008415</Asset>
                       </Item>
                       <Item>
-                        <Asset>1500011350</Asset>
+                        <Asset>2146009350</Asset>
                       </Item>
-                    </UnlockAssets>
+                                          <Item>
+                        <Asset>2146009420</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009421</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146009422</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2146008404</Asset>
+                      </Item>
+                      
+                      <Item>
+                        <Asset>2146008604</Asset>
+                      </Item>
+                      
+</UnlockAssets>
                   </ActionUnlockAsset>
                 </Values>
               </TriggerAction>

@@ -1,0 +1,666 @@
+<ModOps>
+  <!-- # Tier 3: Diagonal Artisan Residence - Family-Separated Building Assets -->
+  
+  <!-- diagonalx2 family -->
+  <ModOp Type="addNextSibling" GUID="1010345">
+    <Asset>
+      <BaseAssetGUID>1010345</BaseAssetGUID>
+      <Values>
+        <Standard>
+          <GUID>2146008403</GUID>
+          <Name>Diagonal Artisan - diagonalx2</Name>
+          <IconFilename>data/ui/jakob/icon_artisans_x2_diag.png</IconFilename>
+          <InfoDescription>2146008424</InfoDescription>
+        </Standard>
+        <Locked>
+          <DefaultLockedState>0</DefaultLockedState>
+        </Locked>
+        <Blocking>
+          <DeletePropsRadius>1</DeletePropsRadius>
+          <HidePropsRadius>1</HidePropsRadius>
+          <RemovePropsRadius>1</RemovePropsRadius>
+        </Blocking>
+        <Building>
+          <BuildModeRandomRotation>90</BuildModeRandomRotation>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+          <BuildingCategoryName>2146008426</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <PickingAsset>2146008403</PickingAsset>
+          <InfluencedByNeighbors>
+            <Item>
+              <Building>0</Building>
+            </Item>
+          </InfluencedByNeighbors>
+        </Building>
+        <Constructable>
+          <ConstructionMenuIcon>2146008403</ConstructionMenuIcon>
+        </Constructable>
+        <Upgradable>
+          <NextGUID>2146008404</NextGUID>
+        </Upgradable>
+        <Object>
+          <Variations>
+            <Item><Filename>data/jakob/diagonal-artisans/t3diagsmallA.cfg</Filename></Item>
+            <Item><Filename>data/jakob/diagonal-artisans/t3diagsmallB.cfg</Filename></Item>
+            <Item><Filename>data/jakob/diagonal-artisans/t3diagsmallC.cfg</Filename></Item>
+            <Item><Filename>data/jakob/diagonal-artisans/t3diagsmallD.cfg</Filename></Item>
+            <Item><Filename>data/jakob/diagonal-artisans/t3diagsmallE.cfg</Filename></Item>
+            <Item><Filename>data/jakob/diagonal-artisans/t3diagsmallEb.cfg</Filename></Item>
+            <Item><Filename>data/jakob/diagonal-artisans/t3diagsmallEc.cfg</Filename></Item>
+          </Variations>
+        <Skins>
+            <SkinList>
+              <Item><SkinAssetGuid>2146009617</SkinAssetGuid></Item>
+              <Item><SkinAssetGuid>2146009618</SkinAssetGuid></Item>
+              <Item><SkinAssetGuid>2146009619</SkinAssetGuid></Item>
+              <Item><SkinAssetGuid>2146009620</SkinAssetGuid></Item>
+              <Item><SkinAssetGuid>2146009621</SkinAssetGuid></Item>
+              <Item><SkinAssetGuid>2146009902</SkinAssetGuid></Item>
+              <Item><SkinAssetGuid>2146009903</SkinAssetGuid></Item>
+            </SkinList>
+          </Skins>
+        </Object>
+        <FloorStackOwner>
+          <UpgradeTargetGUID>2146008503</UpgradeTargetGUID>
+          <AddFloorCost>
+            <Item>
+              <Ingredient>1010017</Ingredient>
+              <Amount>1500</Amount>
+            </Item>
+            <Item>
+              <Ingredient>1010196</Ingredient>
+              <Amount>5</Amount>
+            </Item>
+            <Item>
+              <Ingredient>1010205</Ingredient>
+              <Amount>4</Amount>
+            </Item>
+            <Item>
+              <Ingredient>1010218</Ingredient>
+              <Amount>3</Amount>
+            </Item>
+            <Item>
+              <Ingredient>1010207</Ingredient>
+              <Amount>2</Amount>
+            </Item>
+          </AddFloorCost>
+        </FloorStackOwner>
+        <Audio />
+              <Residence7>
+          <!-- allow upgrade without a full house of residents (matches pre-split working combined buildings) -->
+          <ResidentsRequiredForUpgrade>0</ResidentsRequiredForUpgrade>
+        </Residence7>
+</Values>
+    </Asset>
+  </ModOp>
+  
+  <!-- diagonal_diagonal family -->
+  <ModOp Type="addNextSibling" GUID="1010345">
+    
+  </ModOp>
+  
+  <!-- diagonal_narrow family -->
+  <ModOp Type="addNextSibling" GUID="1010345">
+    <Asset>
+      <BaseAssetGUID>1010345</BaseAssetGUID>
+      <Values>
+        <Standard>
+          <GUID>2146008603</GUID>
+          <Name>Diagonal Artisan - diagonal_narrow</Name>
+          <IconFilename>data/ui/jakob/icon_artisans_narrow_diag.png</IconFilename>
+          <InfoDescription>2146008424</InfoDescription>
+        </Standard>
+        <Locked>
+          <DefaultLockedState>0</DefaultLockedState>
+        </Locked>
+        <Blocking>
+          <DeletePropsRadius>1</DeletePropsRadius>
+          <HidePropsRadius>1</HidePropsRadius>
+          <RemovePropsRadius>1</RemovePropsRadius>
+        </Blocking>
+        <Building>
+          <BuildModeRandomRotation>90</BuildModeRandomRotation>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+          <BuildingCategoryName>2146008426</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <PickingAsset>2146008603</PickingAsset>
+          <InfluencedByNeighbors>
+            <Item>
+              <Building>0</Building>
+            </Item>
+          </InfluencedByNeighbors>
+        </Building>
+        <Constructable>
+          <ConstructionMenuIcon>2146008603</ConstructionMenuIcon>
+        </Constructable>
+        <Upgradable>
+          <NextGUID>2146008604</NextGUID>
+        </Upgradable>
+        <Object>
+          <Variations>
+            <Item><Filename>data/jakob/diagonal-artisans/diagonal_narrow.cfg</Filename></Item>
+          
+            <Item><Filename>data/jakob/diagonal-artisans/diagonal_narrow2.cfg</Filename></Item>
+          <Item><Filename>data/jakob/diagonal-artisans/diagonal_wide.cfg</Filename></Item><Item><Filename>data/jakob/diagonal-artisans/diagonal_wide2.cfg</Filename></Item></Variations>
+        
+          <Skins>
+            <SkinList>
+              <Item><SkinAssetGuid>2146009960</SkinAssetGuid></Item>
+            <Item><SkinAssetGuid>2146003000</SkinAssetGuid></Item>
+            </SkinList>
+          </Skins>
+        </Object>
+        <FloorStackOwner>
+          <UpgradeTargetGUID>2146008503</UpgradeTargetGUID>
+          <AddFloorCost>
+            <Item>
+              <Ingredient>1010017</Ingredient>
+              <Amount>1500</Amount>
+            </Item>
+            <Item>
+              <Ingredient>1010196</Ingredient>
+              <Amount>5</Amount>
+            </Item>
+            <Item>
+              <Ingredient>1010205</Ingredient>
+              <Amount>4</Amount>
+            </Item>
+            <Item>
+              <Ingredient>1010218</Ingredient>
+              <Amount>3</Amount>
+            </Item>
+            <Item>
+              <Ingredient>1010207</Ingredient>
+              <Amount>2</Amount>
+            </Item>
+          </AddFloorCost>
+        </FloorStackOwner>
+        <Audio />
+              <Residence7>
+          <!-- allow upgrade without a full house of residents (matches pre-split working combined buildings) -->
+          <ResidentsRequiredForUpgrade>0</ResidentsRequiredForUpgrade>
+        </Residence7>
+</Values>
+    </Asset>
+  </ModOp>
+  
+    
+  <!-- diagonal_wide family -->
+  <ModOp Type="addNextSibling" GUID="1010345">
+    
+  </ModOp>
+  
+    
+  <!-- endpiece family -->
+  <ModOp Type="addNextSibling" GUID="1010345">
+    <Asset>
+      <BaseAssetGUID>1010345</BaseAssetGUID>
+      <Values>
+        <Standard>
+          <GUID>2146009003</GUID>
+          <Name>Diagonal Artisan - endpiece</Name>
+          <IconFilename>data/ui/jakob/icon_diagonal_endpiece.png</IconFilename>
+          <InfoDescription>2146008424</InfoDescription>
+        </Standard>
+        <Locked>
+          <DefaultLockedState>0</DefaultLockedState>
+        </Locked>
+        <Blocking>
+          <DeletePropsRadius>1</DeletePropsRadius>
+          <HidePropsRadius>1</HidePropsRadius>
+          <RemovePropsRadius>1</RemovePropsRadius>
+        </Blocking>
+        <Building>
+          <BuildModeRandomRotation>90</BuildModeRandomRotation>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+          <BuildingCategoryName>2146008426</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <PickingAsset>2146009003</PickingAsset>
+          <InfluencedByNeighbors>
+            <Item>
+              <Building>0</Building>
+            </Item>
+          </InfluencedByNeighbors>
+        </Building>
+        <Constructable>
+          <ConstructionMenuIcon>2146009003</ConstructionMenuIcon>
+        </Constructable>
+        <Upgradable>
+          <NextGUID>2146009005</NextGUID>
+        </Upgradable>
+        <Object>
+          <Variations>
+            <Item><Filename>data/jakob/diagonal-artisans/endpiece.cfg</Filename></Item>
+          </Variations>
+        </Object>
+        <FloorStackOwner>
+          <UpgradeTargetGUID>0</UpgradeTargetGUID>
+        </FloorStackOwner>
+        <Audio />
+      </Values>
+    </Asset>
+<Asset>
+          <Template>Skin</Template>
+          <Values>
+            <Standard>
+              <GUID>2146009617</GUID>
+              <Name>Artisan Estate Skin 1</Name>
+              <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier03_brick.png</IconFilename>
+            </Standard>
+            <Skin>
+              <SkinName>728</SkinName>
+              <SkinDescription>729</SkinDescription>
+              <SkinVariations>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009617/estate01.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009617/estate02.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009617/estate03.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009617/estate04.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009617/estate01.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009617/estate02.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009617/estate02.cfg</FileName>
+                </Item>
+              </SkinVariations>
+              <SkinCategoryDescription>5757</SkinCategoryDescription>
+            </Skin>
+            <Locked>
+              <DefaultLockedState>0</DefaultLockedState>
+              <Scope>Account</Scope>
+              <VisibleWhenLocked>1</VisibleWhenLocked>
+            </Locked>
+            <Text />
+          </Values>
+        </Asset>
+<Asset>
+          <Template>Skin</Template>
+          <Values>
+            <Standard>
+              <GUID>2146009618</GUID>
+              <Name>Artisan Estate Skin 2</Name>
+              <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier03_brick.png</IconFilename>
+            </Standard>
+            <Skin>
+              <SkinName>728</SkinName>
+              <SkinDescription>729</SkinDescription>
+              <SkinVariations>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009618/estate01.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009618/estate02.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009618/estate03.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009618/estate04.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009618/estate01.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009618/estate02.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009618/estate02.cfg</FileName>
+                </Item>
+              </SkinVariations>
+              <SkinCategoryDescription>5757</SkinCategoryDescription>
+            </Skin>
+            <Locked>
+              <DefaultLockedState>0</DefaultLockedState>
+              <Scope>Account</Scope>
+              <VisibleWhenLocked>1</VisibleWhenLocked>
+            </Locked>
+            <Text />
+          </Values>
+        </Asset>
+<Asset>
+          <Template>Skin</Template>
+          <Values>
+            <Standard>
+              <GUID>2146009619</GUID>
+              <Name>Artisan Estate Skin 3</Name>
+              <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier03_brick.png</IconFilename>
+            </Standard>
+            <Skin>
+              <SkinName>728</SkinName>
+              <SkinDescription>729</SkinDescription>
+              <SkinVariations>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009619/estate01.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009619/estate02.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009619/estate03.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009619/estate04.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009619/estate01.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009619/estate02.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009619/estate02.cfg</FileName>
+                </Item>
+              </SkinVariations>
+              <SkinCategoryDescription>5757</SkinCategoryDescription>
+            </Skin>
+            <Locked>
+              <DefaultLockedState>0</DefaultLockedState>
+              <Scope>Account</Scope>
+              <VisibleWhenLocked>1</VisibleWhenLocked>
+            </Locked>
+            <Text />
+          </Values>
+        </Asset>
+<Asset>
+          <Template>Skin</Template>
+          <Values>
+            <Standard>
+              <GUID>2146009620</GUID>
+              <Name>Artisan Estate Skin 4</Name>
+              <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier03_brick.png</IconFilename>
+            </Standard>
+            <Skin>
+              <SkinName>728</SkinName>
+              <SkinDescription>729</SkinDescription>
+              <SkinVariations>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009620/estate01.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009620/estate02.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009620/estate03.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009620/estate04.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009620/estate01.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009620/estate02.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009620/estate02.cfg</FileName>
+                </Item>
+              </SkinVariations>
+              <SkinCategoryDescription>5757</SkinCategoryDescription>
+            </Skin>
+            <Locked>
+              <DefaultLockedState>0</DefaultLockedState>
+              <Scope>Account</Scope>
+              <VisibleWhenLocked>1</VisibleWhenLocked>
+            </Locked>
+            <Text />
+          </Values>
+        </Asset>
+<Asset>
+          <Template>Skin</Template>
+          <Values>
+            <Standard>
+              <GUID>2146009621</GUID>
+              <Name>Artisan Estate Skin 5</Name>
+              <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier03_brick.png</IconFilename>
+            </Standard>
+            <Skin>
+              <SkinName>728</SkinName>
+              <SkinDescription>729</SkinDescription>
+              <SkinVariations>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009621/estate01.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009621/estate02.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009621/estate03.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009621/estate04.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009621/estate01.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009621/estate02.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009621/estate02.cfg</FileName>
+                </Item>
+              </SkinVariations>
+              <SkinCategoryDescription>5757</SkinCategoryDescription>
+            </Skin>
+            <Locked>
+              <DefaultLockedState>0</DefaultLockedState>
+              <Scope>Account</Scope>
+              <VisibleWhenLocked>1</VisibleWhenLocked>
+            </Locked>
+            <Text />
+          </Values>
+        </Asset>
+  <Asset>
+          <Template>Skin</Template>
+          <Values>
+            <Standard>
+              <GUID>2146009902</GUID>
+              <Name>Artisan Estate Mix A (skin03 roofs)</Name>
+              <IconFilename>data/ui/jakob/icon_artisan_scraper_colored.png</IconFilename>
+            </Standard>
+            <Skin>
+              <!-- cut/paste skin: skin03 atlas regions composited into regular artisan estate atlases (roof) -->
+              <SkinName>2146009954</SkinName>
+              <SkinDescription>2146009955</SkinDescription>
+              <SkinVariations>
+            <Item>
+              <FileName>data/jakob/diagonal-artisans/skins/2146009902/estate01.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/diagonal-artisans/skins/2146009902/estate02.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/diagonal-artisans/skins/2146009902/estate03.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/diagonal-artisans/skins/2146009902/estate04.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/diagonal-artisans/skins/2146009902/estate01.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/diagonal-artisans/skins/2146009902/estate02.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/diagonal-artisans/skins/2146009902/estate02.cfg</FileName>
+            </Item>
+          </SkinVariations>
+              <SkinCategoryDescription>2146008599</SkinCategoryDescription>
+            </Skin>
+            <Locked>
+              <DefaultLockedState>0</DefaultLockedState>
+              <Scope>Account</Scope>
+              <VisibleWhenLocked>1</VisibleWhenLocked>
+            </Locked>
+            <Text />
+          </Values>
+        </Asset>
+<Asset>
+          <Template>Skin</Template>
+          <Values>
+            <Standard>
+              <GUID>2146009903</GUID>
+              <Name>Artisan Estate Mix C (skin03 walls)</Name>
+              <IconFilename>data/ui/jakob/icon_artisan_scraper_colored.png</IconFilename>
+            </Standard>
+            <Skin>
+              <!-- cut/paste skin: skin03 atlas regions composited into regular artisan estate atlases (wall) -->
+              <SkinName>2146009956</SkinName>
+              <SkinDescription>2146009957</SkinDescription>
+              <SkinVariations>
+            <Item>
+              <FileName>data/jakob/diagonal-artisans/skins/2146009903/estate01.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/diagonal-artisans/skins/2146009903/estate02.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/diagonal-artisans/skins/2146009903/estate03.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/diagonal-artisans/skins/2146009903/estate04.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/diagonal-artisans/skins/2146009903/estate01.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/diagonal-artisans/skins/2146009903/estate02.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/diagonal-artisans/skins/2146009903/estate02.cfg</FileName>
+            </Item>
+          </SkinVariations>
+              <SkinCategoryDescription>2146008599</SkinCategoryDescription>
+            </Skin>
+            <Locked>
+              <DefaultLockedState>0</DefaultLockedState>
+              <Scope>Account</Scope>
+              <VisibleWhenLocked>1</VisibleWhenLocked>
+            </Locked>
+            <Text />
+          </Values>
+        </Asset>
+  <Asset>
+    <Template>Skin</Template>
+    <Values>
+      <Standard>
+        <GUID>2146009960</GUID>
+        <Name>Artisan Estate Skin 5 Narrow (auto)</Name>
+      </Standard>
+      <Skin>
+        <SkinName>728</SkinName>
+        <SkinDescription>729</SkinDescription>
+        <SkinVariations>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009960/diagonal_narrow.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009960/diagonal_narrow2.cfg</FileName>
+                </Item>
+        <Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009961/diagonal_wide.cfg</FileName>
+                </Item><Item>
+                  <FileName>data/jakob/diagonal-artisans/skins/2146009961/diagonal_wide2.cfg</FileName>
+                </Item></SkinVariations>
+        <SkinCategoryDescription>5757</SkinCategoryDescription>
+      </Skin>
+      <Locked>
+        <DefaultLockedState>0</DefaultLockedState>
+        <Scope>Account</Scope>
+        <VisibleWhenLocked>1</VisibleWhenLocked>
+      </Locked>
+    </Values>
+  </Asset>
+  
+  
+</ModOp>
+  
+  <!-- # Feedback / Neighbor / Upgrade registration -->
+  <Group>
+    <!-- add neighbor influences for all Artisan families -->
+    <ModOp Type="add" GUID="1010345,1010344" Path="/Values/Building/InfluencedByNeighbors" AllowNoMatch="1">
+      <Item>
+        <Building>2146008403</Building>
+      </Item>
+      
+      <Item>
+        <Building>2146008603</Building>
+      </Item>
+      
+      <Item>
+        <Building>2146009003</Building>
+      </Item>
+    </ModOp>
+    <!-- add spawn feedback for all Artisan families -->
+    <ModOp Type="add" GUID="2001091" Path="/Values/FeedbackBuildingGroup/Buildings">
+      <Item>
+        <Building>2146008403</Building>
+      </Item>
+      
+      <Item>
+        <Building>2146008603</Building>
+      </Item>
+      
+      <Item>
+        <Building>2146009003</Building>
+      </Item>
+    </ModOp>
+    <!-- add to neighbor feature for upgrade -->
+    <ModOp Type="add" GUID="7233"
+      Path="/Values/ResidenceUpgradeFeature/BuildingsExcludedFromDefaultVariationRule">
+      <Item>
+        <Building>2146008403</Building>
+      </Item>
+      
+      <Item>
+        <Building>2146008603</Building>
+      </Item>
+      
+      <Item>
+        <Building>2146009003</Building>
+      </Item>
+    </ModOp>
+  </Group>
+
+<ModOp Type="addNextSibling" GUID="2146008603">
+  <!-- variant skin "Narrow A" generated by skin workshop -->
+  <Asset>
+    <Template>Skin</Template>
+    <Values>
+      <Standard>
+        <GUID>2146003000</GUID>
+        <Name>Narrow A</Name>
+        <IconFilename>data/ui/jakob/icon_artisans_narrow_diag.png</IconFilename>
+              </Standard>
+      <Skin>
+        <SkinName>2146003001</SkinName>
+        <SkinDescription>2146003002</SkinDescription>
+        <SkinVariations>
+            <Item>
+              <FileName>data/jakob/diagonal-artisans/skins/2146003000/t3diagnarrowA.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/diagonal-artisans/diagonal_narrow2.cfg</FileName>
+            </Item>
+        </SkinVariations>
+        <SkinCategoryDescription>2001005599</SkinCategoryDescription>
+      </Skin>
+      <Locked>
+        <DefaultLockedState>0</DefaultLockedState>
+        <Scope>Account</Scope>
+        <VisibleWhenLocked>1</VisibleWhenLocked>
+      </Locked>
+      <Text />
+    </Values>
+  </Asset>
+</ModOp>
+</ModOps>

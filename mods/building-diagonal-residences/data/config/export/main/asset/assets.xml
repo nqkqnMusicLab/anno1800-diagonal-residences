@@ -1,1 +1,1085 @@
-<ModOps />
+<!--
+  https://github.com/jakobharder/anno1800-jakobs-mods
+-->
+<ModOps>
+  <!-- # Effects -->
+  <!-- share expensive modops -->
+  <Group>
+    <!-- Replace "Engineers" with "All Engineers" in items and specialists.
+        Can be done multiple times and mods properly adding themselves to 193861 should be fine. -->
+    <ModOp Type="replace" AllowNoMatch="1"
+      Path="//EffectTargets/Item[GUID='1010346' and (../../../../Template='TownhallBuff' or ../../../../Template='GuildhouseItem' or ../../../../Template='TownhallItem')]">
+      <Item>
+        <GUID>193861</GUID>
+      </Item>
+    </ModOp>
+    <!-- residence buff targets -->
+    <ModOp Type="add" Path="//ItemEffectTargetPool/EffectTargetGUIDs[Item/GUID='1010346']">
+      <Item>
+        <GUID>2146008401</GUID>
+      </Item>
+      <Item>
+        <GUID>2146008415</GUID>
+      </Item>
+      <Item>
+        <GUID>2146009201</GUID>
+      </Item>
+      <Item>
+        <GUID>2146009202</GUID>
+      </Item>
+      <Item>
+        <GUID>2146009203</GUID>
+      </Item>
+      <Item>
+        <GUID>2146008404</GUID>
+      </Item>
+      
+      <Item>
+        <GUID>2146008604</GUID>
+      </Item>
+      
+</ModOp>
+    <!-- Replace "Investors" with "All Investors" in items and specialists.
+        Can be done multiple times and mods properly adding themselves to 194026 should be fine. -->
+    <ModOp Type="replace" AllowNoMatch="1"
+      Path="//EffectTargets/Item[GUID='1010347' and (../../../../Template='TownhallBuff' or ../../../../Template='GuildhouseItem' or ../../../../Template='TownhallItem')]">
+      <Item>
+        <GUID>194026</GUID>
+      </Item>
+    </ModOp>
+    <!-- residence buff targets -->
+    <ModOp Type="add" Path="//ItemEffectTargetPool/EffectTargetGUIDs[Item/GUID='1010347']">
+      <Item>
+        <GUID>2146009110</GUID>
+      </Item>
+      <Item>
+        <GUID>2146009350</GUID>
+      </Item>
+      <Item>
+        <GUID>2146009204</GUID>
+      </Item>
+      <Item>
+        <GUID>2146009205</GUID>
+      </Item>
+      <Item>
+        <GUID>2146009206</GUID>
+      </Item>
+      <Item>
+        <GUID>2146009207</GUID>
+      </Item>
+      <Item>
+        <GUID>2146009208</GUID>
+      </Item>
+          <Item>
+        <GUID>2146008405</GUID>
+      </Item>
+      
+      <Item>
+        <GUID>2146008605</GUID>
+      </Item>
+      
+      <Item>
+        <GUID>2146009005</GUID>
+      </Item>
+</ModOp>
+    <!-- Replace "Artisans" with "All Artisans" in items and specialists.
+        Can be done multiple times and mods properly adding themselves to 193862 should be fine. -->
+    <ModOp Type="replace" AllowNoMatch="1"
+      Path="//EffectTargets/Item[GUID='1010345' and (../../../../Template='TownhallBuff' or ../../../../Template='GuildhouseItem' or ../../../../Template='TownhallItem')]">
+      <Item>
+        <GUID>193862</GUID>
+      </Item>
+    </ModOp>
+    <!-- residence buff targets (artisan tier) -->
+    <ModOp Type="add" Path="//ItemEffectTargetPool/EffectTargetGUIDs[Item/GUID='1010345']">
+      <Item>
+        <GUID>2146008301</GUID>
+      </Item>
+      <Item>
+        <GUID>2146008302</GUID>
+      </Item>
+      <Item>
+        <GUID>2146008503</GUID>
+      </Item>
+      <Item>
+        <GUID>2146008504</GUID>
+      </Item>
+          <Item>
+        <GUID>2146008403</GUID>
+      </Item>
+      <Item>
+        <GUID>2146008603</GUID>
+      </Item>
+      
+      <Item>
+        <GUID>2146009003</GUID>
+      </Item>
+      
+      <Item>
+        <GUID>2146009422</GUID>
+      </Item>
+    </ModOp>
+    <!-- Replace "Farmers" with "All Farmers" in items and specialists.
+        Farmers share the farmer+worker pool in vanilla; route to the mod's
+        dedicated All Farmer Residences pool (1500301948) instead. -->
+    <ModOp Type="replace" AllowNoMatch="1"
+      Path="//EffectTargets/Item[GUID='1010343' and (../../../../Template='TownhallBuff' or ../../../../Template='GuildhouseItem' or ../../../../Template='TownhallItem')]">
+      <Item>
+        <GUID>1500301948</GUID>
+      </Item>
+    </ModOp>
+    <!-- residence buff targets (farmer tier) -->
+    <ModOp Type="add" Path="//ItemEffectTargetPool/EffectTargetGUIDs[Item/GUID='1010343']">
+      <Item>
+        <GUID>2146008101</GUID>
+      </Item>
+          <Item>
+        <GUID>2146008601</GUID>
+      </Item>
+      
+      <Item>
+        <GUID>2146009001</GUID>
+      </Item>
+      <Item>
+        <GUID>2146009401</GUID>
+      </Item>
+      
+      <Item>
+        <GUID>2146009420</GUID>
+      </Item>
+    </ModOp>
+    <!-- Replace "Workers" with "All Workers" in items and specialists.
+        Workers share the farmer+worker pool in vanilla; route to the mod's
+        dedicated All Worker Residences pool (1500301949) instead. -->
+    <ModOp Type="replace" AllowNoMatch="1"
+      Path="//EffectTargets/Item[GUID='1010344' and (../../../../Template='TownhallBuff' or ../../../../Template='GuildhouseItem' or ../../../../Template='TownhallItem')]">
+      <Item>
+        <GUID>1500301949</GUID>
+      </Item>
+    </ModOp>
+    <!-- residence buff targets (worker tier) -->
+    <ModOp Type="add" Path="//ItemEffectTargetPool/EffectTargetGUIDs[Item/GUID='1010344']">
+      <Item>
+        <GUID>2146008201</GUID>
+      </Item>
+      <Item>
+        <GUID>2146008501</GUID>
+      </Item>
+      <Item>
+        <GUID>2146008502</GUID>
+      </Item>
+          <Item>
+        <GUID>2146008602</GUID>
+      </Item>
+      
+      <Item>
+        <GUID>2146009002</GUID>
+      </Item>
+      <Item>
+        <GUID>2146009402</GUID>
+      </Item>
+      
+      <Item>
+        <GUID>2146009421</GUID>
+      </Item>
+    </ModOp>
+  </Group>
+
+  <!-- # Construction Menu -->
+  <Group>
+    
+    <!-- engineers menu: insert before first -->
+    <!-- city menu: insert after upgradable workers, fallbacks: pescatarians, farmers, append -->
+  </Group>
+
+  <!-- # Direct Menu Insertion (bypass separate category) -->
+  <Group>
+    <!-- farmer residence -> farmer menu -->
+    
+    <!-- worker residence -> worker menu -->
+    
+    <!-- artisan residences -> artisan menu -->
+    
+    <!-- engineer residence -> engineer menu -->
+    <!-- REMOVED: legacy all-variants building 2146008401 direct button.
+         Old pre-family-split architecture (one building, all family cfgs as
+         variants) - must not be directly buildable; family buildings live in
+         the diagonal-residences submenu categories 6510-6515 instead. -->
+    <!-- investor residence -> investor menu -->
+    
+    <!-- all residences -> city menu -->
+</Group>
+
+  <!-- # Cheats -->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="101608">
+      <Asset>
+        <Template>Text</Template>
+        <Values>
+          <Standard>
+            <GUID>2146009565</GUID>
+            <Name>Cheats Marker</Name>
+          </Standard>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    <ModOp Type="merge" GUID="2146009565"
+      Condition="#cheat-instant-residences-jakob"
+      Path="/Values">
+      <InstantResidences />
+    </ModOp>
+    <ModOp Type="merge" GUID="2146009565"
+      Condition="#Insta_Residences"
+      Path="/Values">
+      <InstantResidences />
+    </ModOp>
+
+    <Group Condition="@2146009565/InstantResidences">
+      <!-- investor menu -->
+    </Group>
+  </Group>
+
+  <!-- # Residence upgrade feature: register terrace + skyscraper targets so the
+       floor-stack / terrace upgrade recognises them (mirrors vanilla skyscrapers
+       601888-601891 / 601882-601886 and jakob terrace 1500010200/1500010225). -->
+  <ModOp Type="add" GUID="7233" Path="/Values/ResidenceUpgradeFeature/BuildingsExcludedFromDefaultVariationRule">
+    <Item>
+        <Building>2146008501</Building>
+</Item>
+    <Item>
+        <Building>2146008502</Building>
+</Item>
+    <Item>
+        <Building>2146008503</Building>
+</Item>
+    <Item>
+        <Building>2146008504</Building>
+</Item>
+    <Item>
+      <Building>2146009201</Building>
+    </Item>
+    <Item>
+      <Building>2146009202</Building>
+    </Item>
+    <Item>
+      <Building>2146009203</Building>
+    </Item>
+    <Item>
+      <Building>2146009204</Building>
+    </Item>
+    <Item>
+      <Building>2146009205</Building>
+    </Item>
+    <Item>
+      <Building>2146009206</Building>
+    </Item>
+    <Item>
+      <Building>2146009207</Building>
+    </Item>
+    <Item>
+      <Building>2146009208</Building>
+    </Item>
+  </ModOp>
+
+  <!-- # Terrace neighbor-influence + feedback-group registration (mirrors jakob
+       terraced houses 1500010200/201/225/226). L1 buildings inherit
+       BaseAssetGUID=1010346, so patching 1010346/1010347 propagates the terrace
+       GUIDs into every terrace piece's InfluencedByNeighbors list. Without this
+       the L1->L2 floor-stack upgrade cannot resolve target variations. -->
+  <ModOp Type="add" GUID="1010346,1010347" Path="/Values/Building/InfluencedByNeighbors">
+    <Item>
+        <Building>2146008501</Building>
+</Item>
+    <Item>
+        <Building>2146008502</Building>
+</Item>
+    <Item>
+        <Building>2146008503</Building>
+</Item>
+    <Item>
+        <Building>2146008504</Building>
+</Item>
+  </ModOp>
+  <ModOp Type="add" GUID="2001089" Path="/Values/FeedbackBuildingGroup/Buildings">
+    <Item>
+        <Building>2146008501</Building>
+</Item>
+    <Item>
+        <Building>2146008502</Building>
+</Item>
+  </ModOp>
+  <ModOp Type="add" GUID="2001090" Path="/Values/FeedbackBuildingGroup/Buildings">
+    <Item>
+        <Building>2146008503</Building>
+</Item>
+    <Item>
+        <Building>2146008504</Building>
+</Item>
+  </ModOp>
+
+  <!-- PickingAsset now hardcoded per-asset (ModOps cannot target addNextSibling GUIDs) -->
+
+<!-- # Includes -->
+  <Include File="/data/jakob/diagonal-farmers/assets.include.xml" />
+  <Include File="/data/jakob/diagonal-workers/assets.include.xml" />
+  <Include File="/data/jakob/diagonal-artisans/assets.include.xml" />
+  <Include File="/data/jakob/diagonal-investors/assets.include.xml" />
+  <Include File="/data/jakob/diagonal-engineers/assets.include.xml" />
+  <Include File="/data/jakob/diagonal-terrace/assets.include.xml" />
+  <Include File="/data/jakob/diagonal-skyscrapers/assets.include.xml" />
+  <Include File="/data/jakob/narrow-residences/assets.include.xml" />
+  <!-- # Diagonal ornaments (bundled from Jakob's diagonal-ornaments-v1.0.7) -->
+  <Include File="/data/jakob/diagonal-greenery/assets.include.xml" />
+  <Include File="/data/jakob/diagonal-park/assets.include.xml" />
+  <Include File="/data/jakob/diagonal-fence/assets.include.xml" />
+  <!-- walls ships but stays disabled upstream: <Include File="/data/jakob/diagonal-walls/assets.include.xml" /> -->
+<Include File="./unlocks.include.xml" />
+
+  <!-- # jje Skins -->
+  <ModOp Type="addNextSibling" GUID="101037221" Condition="~">
+    <Asset>
+      <Template>Skin</Template>
+      <Values>
+        <Standard>
+          <GUID>2146008412</GUID>
+          <Name>Diagonal Engineer Skin, jje</Name>
+          <IconFilename>data/jakob/diagonal-engineers/skinjje/icon_tier04_jje.png</IconFilename>
+        </Standard>
+        <Skin>
+          <SkinName>1500010413</SkinName>
+          <SkinDescription>1500010414</SkinDescription>
+          <SkinVariations>
+            <Item>
+              <FileName>data/jakob/diagonal-engineers/skinjje/diagonal_wide.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/diagonal-engineers/skinjje/diagonal_wide2.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/diagonal-engineers/skinjje/diagonal_narrow.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/diagonal-engineers/skinjje/diagonal_narrow2.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/diagonal-engineers/skinjje/diagonal_diagonal.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/diagonal-engineers/skinjje/diagonalx2.cfg</FileName>
+            </Item>
+          </SkinVariations>
+        </Skin>
+        <Locked>
+          <DefaultLockedState>0</DefaultLockedState>
+        </Locked>
+        <Text />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>Skin</Template>
+      <Values>
+        <Standard>
+          <GUID>2146008421</GUID>
+          <Name>Narrow Engineer Skin, jje</Name>
+          <IconFilename>data/jakob/diagonal-engineers/skinjje/icon_tier04_jje.png</IconFilename>
+        </Standard>
+        <Skin>
+          <SkinName>1500010413</SkinName>
+          <SkinDescription>1500010414</SkinDescription>
+          <SkinVariations>
+            <Item>
+              <FileName>data/jakob/diagonal-engineers/skinjje/3x1.cfg</FileName>
+            </Item>
+          </SkinVariations>
+        </Skin>
+        <Locked>
+          <DefaultLockedState>0</DefaultLockedState>
+        </Locked>
+        <Text />
+      </Values>
+    </Asset>
+  </ModOp>
+
+  <!-- # Post fixes -->
+  <ModOp Type="add" GUID="2146008401,2146008402,2146008407,2146008408" Path="/Values">
+    <CultureUpgrade>
+      <!-- I accidentally used this GUID for a buff previously.
+           This makes sure it's at least not shown in the UI. -->
+      <HideBuff>1</HideBuff>
+    </CultureUpgrade>
+  </ModOp>
+
+    
+
+    <ModOp Type="addNextSibling" GUID="1010372">
+      <Asset>
+        <Template>Text</Template>
+        <Values>
+          <Standard>
+            <GUID>2146009502</GUID>
+            <Name>Diagonal x2 Family</Name>
+            <Text>Diagonal x2 family residences</Text>
+          </Standard>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    
+
+    <ModOp Type="addNextSibling" GUID="1010372">
+      <Asset>
+        <Template>Text</Template>
+        <Values>
+          <Standard>
+            <GUID>2146009503</GUID>
+            <Name>Diagonal Family</Name>
+            <Text>Diagonal family residences</Text>
+          </Standard>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    
+
+    <ModOp Type="addNextSibling" GUID="1010372">
+      <Asset>
+        <Template>Text</Template>
+        <Values>
+          <Standard>
+            <GUID>2146009504</GUID>
+            <Name>Narrow Family</Name>
+            <Text>Narrow family residences</Text>
+          </Standard>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    
+
+    <ModOp Type="addNextSibling" GUID="1010372">
+      <Asset>
+        <Template>Text</Template>
+        <Values>
+          <Standard>
+            <GUID>2146009505</GUID>
+            <Name>Narrow2 Family</Name>
+            <Text>Narrow2 family residences</Text>
+          </Standard>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    
+
+    <ModOp Type="addNextSibling" GUID="1010372">
+      <Asset>
+        <Template>Text</Template>
+        <Values>
+          <Standard>
+            <GUID>2146009506</GUID>
+            <Name>Wide Family</Name>
+            <Text>Wide family residences</Text>
+          </Standard>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    
+
+    <ModOp Type="addNextSibling" GUID="1010372">
+      <Asset>
+        <Template>Text</Template>
+        <Values>
+          <Standard>
+            <GUID>2146009507</GUID>
+            <Name>Wide2 Family</Name>
+            <Text>Wide2 family residences</Text>
+          </Standard>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="1010372">
+      <Asset>
+        <Template>Text</Template>
+        <Values>
+          <Standard>
+            <GUID>2146009508</GUID>
+            <Name>Endpiece Family</Name>
+            <Text>Endpiece family residences</Text>
+          </Standard>
+        </Values>
+      </Asset>
+    </ModOp>
+
+
+
+<!-- ===== v1.11.6 flattened diagonal residence menus ===== -->
+  <ModOp Type="addNextSibling" GUID="500092">
+  <Asset>
+    <Template>ConstructionCategory</Template>
+    <Values>
+      <Standard>
+        <GUID>2146009510</GUID>
+        <Name>diagonal_residences_menu</Name>
+        <IconFilename>data/ui/jakob/icon_diagonal_residences.png</IconFilename>
+      </Standard>
+      <ConstructionCategory>
+        <BuildingList>
+        <Item>
+              <Building>2146009401</Building>
+              <Residence/>
+            </Item>
+        
+        <Item>
+              <Building>2146009420</Building>
+              <Residence/>
+            </Item>
+        <Item>
+              <Building>2146008601</Building>
+              <Residence/>
+            </Item>
+        
+        <Item>
+              <Building>2146009402</Building>
+              <Residence/>
+            </Item>
+        
+        <Item>
+              <Building>2146009421</Building>
+              <Residence/>
+            </Item>
+        <Item>
+              <Building>2146008602</Building>
+              <Residence/>
+            </Item>
+        
+        <Item>
+              <Building>2146008403</Building>
+              <Residence/>
+            </Item>
+        
+        <Item>
+              <Building>2146009422</Building>
+              <Residence/>
+            </Item>
+        <Item>
+              <Building>2146008603</Building>
+              <Residence/>
+            </Item>
+        
+        <Item>
+              <Building>2146008404</Building>
+              <Residence/>
+            </Item>
+        
+        <Item>
+              <Building>2146008415</Building>
+              <Residence/>
+            </Item>
+        <Item>
+              <Building>2146008604</Building>
+              <Residence/>
+            </Item>
+        
+        <Item>
+              <Building>2146008405</Building>
+              <Residence/>
+            </Item>
+        
+        <Item>
+              <Building>2146009350</Building>
+              <Residence/>
+            </Item>
+        <Item>
+              <Building>2146008605</Building>
+              <Residence/>
+            </Item>
+        
+        <Item>
+              <Building>2146008402</Building>
+            </Item>
+        <!-- v1.11.49: street ornaments were asset-registered but missing from
+             this BuildingList -> no menu button (roundabout 9840, alley path
+             9850, endpiece-art cover test 9853) -->
+<!-- v1.11.61: 3x3 curve cover got its own ornament/button (was a
+             variation of the 2x2 cover) - needs explicit BuildingList entry
+             or no menu button appears -->
+</BuildingList>
+                <CategoryDescription>2146009520</CategoryDescription>
+        </ConstructionCategory>
+      <Locked />
+    </Values>
+  </Asset>
+  </ModOp>
+
+  <!-- Curves submenu: hosts the 8 curve-cover size buttons (5 street-group
+       + 3 avenue-group). Moved out of the residences menu (user request). -->
+  
+
+  <ModOp Type="addNextSibling" GUID="500092">
+  <Asset>
+    <Template>ConstructionCategory</Template>
+    <Values>
+      <Standard>
+        <GUID>2146009511</GUID>
+        <Name>diagonal_residences_menu</Name>
+        <IconFilename>data/ui/jakob/icon_diagonal_farmer.png</IconFilename>
+      </Standard>
+      <ConstructionCategory>
+        <BuildingList>
+        <Item>
+          <Building>2146009401</Building>
+        </Item>
+        
+        <Item>
+          <Building>2146008601</Building>
+        </Item>
+        
+        
+                <Item>
+          <Building>2146009420</Building>
+        </Item>
+        <Item>
+          <Building>2146008402</Building>
+        </Item>
+</BuildingList>
+                <CategoryDescription>2146009521</CategoryDescription>
+        </ConstructionCategory>
+      <Locked />
+    </Values>
+  </Asset>
+  </ModOp>
+
+  <ModOp Type="addNextSibling" GUID="500092">
+  <Asset>
+    <Template>ConstructionCategory</Template>
+    <Values>
+      <Standard>
+        <GUID>2146009512</GUID>
+        <Name>diagonal_residences_menu</Name>
+        <IconFilename>data/ui/jakob/icon_diagonal_worker.png</IconFilename>
+      </Standard>
+      <ConstructionCategory>
+        <BuildingList>
+        <Item>
+          <Building>2146009402</Building>
+        </Item>
+        
+        <Item>
+          <Building>2146008602</Building>
+        </Item>
+        
+        
+                <Item>
+          <Building>2146009421</Building>
+        </Item>
+        <Item>
+          <Building>2146008402</Building>
+        </Item>
+</BuildingList>
+                <CategoryDescription>2146009522</CategoryDescription>
+        </ConstructionCategory>
+      <Locked />
+    </Values>
+  </Asset>
+  </ModOp>
+
+  <ModOp Type="addNextSibling" GUID="500092">
+  <Asset>
+    <Template>ConstructionCategory</Template>
+    <Values>
+      <Standard>
+        <GUID>2146009513</GUID>
+        <Name>diagonal_residences_menu</Name>
+        <IconFilename>data/ui/jakob/icon_diagonal_artisan.png</IconFilename>
+      </Standard>
+      <ConstructionCategory>
+        <BuildingList>
+        <Item>
+          <Building>2146008403</Building>
+        </Item>
+        
+        <Item>
+          <Building>2146008603</Building>
+        </Item>
+        
+        
+                <Item>
+          <Building>2146009422</Building>
+        </Item>
+        <Item>
+          <Building>2146008402</Building>
+        </Item>
+</BuildingList>
+                <CategoryDescription>2146009523</CategoryDescription>
+        </ConstructionCategory>
+      <Locked />
+    </Values>
+  </Asset>
+  </ModOp>
+
+  <ModOp Type="addNextSibling" GUID="500092">
+  <Asset>
+    <Template>ConstructionCategory</Template>
+    <Values>
+      <Standard>
+        <GUID>2146009514</GUID>
+        <Name>diagonal_residences_menu</Name>
+        <IconFilename>data/ui/jakob/icon_diagonal_engineers.png</IconFilename>
+      </Standard>
+      <ConstructionCategory>
+        <BuildingList>
+        
+        
+        
+        
+        
+        
+                <Item>
+          <Building>2146008415</Building>
+        </Item>
+        <Item>
+          <Building>2146008404</Building>
+        </Item>
+        
+        <Item>
+          <Building>2146008604</Building>
+        </Item>
+        
+        <Item>
+          <Building>2146008402</Building>
+        </Item>
+</BuildingList>
+                <CategoryDescription>2146009524</CategoryDescription>
+        </ConstructionCategory>
+      <Locked />
+    </Values>
+  </Asset>
+  </ModOp>
+
+  <ModOp Type="addNextSibling" GUID="500092">
+  <Asset>
+    <Template>ConstructionCategory</Template>
+    <Values>
+      <Standard>
+        <GUID>2146009515</GUID>
+        <Name>diagonal_residences_menu</Name>
+        <IconFilename>data/ui/jakob/icon_diagonal_investors.png</IconFilename>
+      </Standard>
+      <ConstructionCategory>
+        <BuildingList>
+        <Item>
+          <Building>2146008405</Building>
+        </Item>
+        
+        <Item>
+          <Building>2146008605</Building>
+        </Item>
+        
+        
+                <Item>
+          <Building>2146009350</Building>
+        </Item>
+        <Item>
+          <Building>2146008402</Building>
+        </Item>
+</BuildingList>
+                <CategoryDescription>2146009525</CategoryDescription>
+        </ConstructionCategory>
+      <Locked />
+    </Values>
+  </Asset>
+  </ModOp>
+
+  <ModOp Type="addNextSibling" GUID="500092" Path="/Values/ConstructionCategory/BuildingList/Item[Residence and Farmer&lt;=0][last()]"><Item>
+          <Building>2146009510</Building>
+        </Item></ModOp>
+
+  <!-- shows Curves submenu button next to Diagonal Residences in City build menu -->
+  
+
+  <!-- shows diagonal residences submenu in Farmers tier menu (farmer narrow house works; family buildings pending fix) -->
+  <ModOp Type="add" GUID="25000189" Path="/Values/ConstructionCategory/BuildingList"><Item>
+      <Building>2146009511</Building>
+      <Farmer>1</Farmer>
+    </Item>
+  </ModOp>
+
+  <!-- shows diagonal residences submenu in Workers tier menu (worker narrow house works; family buildings pending fix) -->
+  <ModOp Type="add" GUID="25000190" Path="/Values/ConstructionCategory/BuildingList"><Item>
+      <Building>2146009512</Building>
+      <Worker>1</Worker>
+    </Item>
+  </ModOp>
+
+  <ModOp Type="add" GUID="25000191" Path="/Values/ConstructionCategory/BuildingList"><Item>
+      <Building>2146009513</Building>
+      <Artisan>1</Artisan>
+    </Item>
+  </ModOp>
+
+  <!-- shows diagonal residences submenu in Engineers tier menu (engineer narrow house works; family buildings pending fix) -->
+  <ModOp Type="add" GUID="25000192" Path="/Values/ConstructionCategory/BuildingList"><Item>
+      <Building>2146009514</Building>
+      <Engineer>1</Engineer>
+    </Item>
+  </ModOp>
+
+  <!-- shows diagonal residences submenu in Investors tier menu (investor narrow house works; family buildings pending fix) -->
+  <ModOp Type="add" GUID="500447" Path="/Values/ConstructionCategory/BuildingList"><Item>
+      <Building>2146009515</Building>
+      <Investor>1</Investor>
+    </Item>
+  </ModOp>
+
+  <!-- endpiece skin: Worker Endpiece -->
+  <ModOp Type="addNextSibling" GUID="2146009001">
+  <Asset>
+    <Template>Skin</Template>
+    <Values>
+      <Standard>
+        <GUID>2146009160</GUID>
+        <Name>Worker Endpiece</Name>
+        <IconFilename>data/ui/jakob/icon_diagonal_endpiece.png</IconFilename>
+      </Standard>
+      <Skin>
+        <SkinName>2146009170</SkinName>
+        <SkinDescription>2146009180</SkinDescription>
+        <SkinVariations>
+          <Item><FileName>data/jakob/diagonal-workers/endpiece.cfg</FileName></Item>
+        </SkinVariations>
+        <SkinCategoryDescription>5757</SkinCategoryDescription>
+      </Skin>
+      <Locked>
+        <DefaultLockedState>0</DefaultLockedState>
+        <Scope>Account</Scope>
+        <VisibleWhenLocked>1</VisibleWhenLocked>
+      </Locked>
+      <Text />
+    </Values>
+  </Asset>
+  </ModOp>
+
+  <!-- endpiece skin: Artisan Endpiece -->
+  <ModOp Type="addNextSibling" GUID="2146009001">
+  <Asset>
+    <Template>Skin</Template>
+    <Values>
+      <Standard>
+        <GUID>2146009161</GUID>
+        <Name>Artisan Endpiece</Name>
+        <IconFilename>data/ui/jakob/icon_diagonal_endpiece.png</IconFilename>
+      </Standard>
+      <Skin>
+        <SkinName>2146009171</SkinName>
+        <SkinDescription>2146009181</SkinDescription>
+        <SkinVariations>
+          <Item><FileName>data/jakob/diagonal-artisans/endpiece.cfg</FileName></Item>
+        </SkinVariations>
+        <SkinCategoryDescription>5757</SkinCategoryDescription>
+      </Skin>
+      <Locked>
+        <DefaultLockedState>0</DefaultLockedState>
+        <Scope>Account</Scope>
+        <VisibleWhenLocked>1</VisibleWhenLocked>
+      </Locked>
+      <Text />
+    </Values>
+  </Asset>
+  </ModOp>
+
+  <!-- endpiece skin: Engineer Endpiece -->
+  <ModOp Type="addNextSibling" GUID="2146009001">
+  <Asset>
+    <Template>Skin</Template>
+    <Values>
+      <Standard>
+        <GUID>2146009162</GUID>
+        <Name>Engineer Endpiece</Name>
+        <IconFilename>data/ui/jakob/icon_diagonal_endpiece.png</IconFilename>
+      </Standard>
+      <Skin>
+        <SkinName>2146009172</SkinName>
+        <SkinDescription>2146009182</SkinDescription>
+        <SkinVariations>
+          <Item><FileName>data/jakob/diagonal-engineers/endpiece.cfg</FileName></Item>
+        </SkinVariations>
+        <SkinCategoryDescription>5757</SkinCategoryDescription>
+      </Skin>
+      <Locked>
+        <DefaultLockedState>0</DefaultLockedState>
+        <Scope>Account</Scope>
+        <VisibleWhenLocked>1</VisibleWhenLocked>
+      </Locked>
+      <Text />
+    </Values>
+  </Asset>
+  </ModOp>
+
+  <!-- endpiece skin: Investor Endpiece -->
+  <ModOp Type="addNextSibling" GUID="2146009001">
+  <Asset>
+    <Template>Skin</Template>
+    <Values>
+      <Standard>
+        <GUID>2146009163</GUID>
+        <Name>Investor Endpiece</Name>
+        <IconFilename>data/ui/jakob/icon_diagonal_endpiece.png</IconFilename>
+      </Standard>
+      <Skin>
+        <SkinName>2146009173</SkinName>
+        <SkinDescription>2146009183</SkinDescription>
+        <SkinVariations>
+          <Item><FileName>data/jakob/diagonal-investors/main/endpiece.cfg</FileName></Item>
+        </SkinVariations>
+        <SkinCategoryDescription>5757</SkinCategoryDescription>
+      </Skin>
+      <Locked>
+        <DefaultLockedState>0</DefaultLockedState>
+        <Scope>Account</Scope>
+        <VisibleWhenLocked>1</VisibleWhenLocked>
+      </Locked>
+      <Text />
+    </Values>
+  </Asset>
+  </ModOp>
+
+  <ModOp Type="replace" GUID="2146009001" Path="/Values/Upgradable">
+    <Upgradable>
+      <NextGUID>0</NextGUID>
+    </Upgradable>
+  </ModOp>
+<ModOp Type="addNextSibling" GUID="1010343">
+  <!-- atlas cut/paste skin "Terrace Generic Test" generated by skin workshop -->
+  <Asset>
+    <Template>Skin</Template>
+    <Values>
+      <Standard>
+        <GUID>2146012821</GUID>
+        <Name>Terrace Generic Test</Name>
+        <IconFilename>data/ui/2kimages/main/3dicons/icon_resident.png</IconFilename>
+              </Standard>
+      <Skin>
+        <SkinName>2146012822</SkinName>
+        <SkinDescription>2146012823</SkinDescription>
+        <SkinVariations>
+            <Item>
+              <FileName>data/jakob/external/atlasmix/terrace_generic_test/cfg/residence_tier01_01_estate01.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/external/atlasmix/terrace_generic_test/cfg/residence_tier01_01_estate02.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/external/atlasmix/terrace_generic_test/cfg/residence_tier01_01_estate03.cfg</FileName>
+            </Item>
+            <Item>
+              <FileName>data/jakob/external/atlasmix/terrace_generic_test/cfg/residence_tier01_01_estate04.cfg</FileName>
+            </Item>
+        </SkinVariations>
+        <SkinCategoryDescription>2146008599</SkinCategoryDescription>
+      </Skin>
+      <Locked>
+        <DefaultLockedState>0</DefaultLockedState>
+        <Scope>Account</Scope>
+        <VisibleWhenLocked>1</VisibleWhenLocked>
+      </Locked>
+      <Text />
+    </Values>
+  </Asset>
+</ModOp>
+<ModOp Type="add" GUID="1010343" Path="/Values/Object/Skins/SkinList">
+    <!-- skin workshop: register generated skin on residence_tier01 -->
+    <Item><SkinAssetGuid>2146012821</SkinAssetGuid></Item>
+  </ModOp>
+
+
+  
+
+  <!-- # Menu -->
+  <ModOp GUID="1010346" Type="addNextSibling">
+    <Asset>
+      <Template>ConstructionCategory</Template>
+      <Values>
+        <Standard>
+          <GUID>1500011171</GUID>
+          <Name>Diagonal Ornaments</Name>
+          <IconFilename>data/ui/jakob/icon_diagonal_ornaments.png</IconFilename>
+        </Standard>
+        <ConstructionCategory>
+          <BuildingList>
+            <Item>
+              <Building>102099</Building>
+            </Item>
+            <Item>
+              <Building>101498</Building>
+            </Item>
+            <Item>
+              <Building>1500010428</Building>
+            </Item>
+            <Item>
+              <Building>102159</Building>
+            </Item>
+            <Item>
+              <Building>102083</Building>
+            </Item>
+            <Item>
+              <Building>1500010224</Building>
+            </Item>
+          </BuildingList>
+          <CategoryDescription>1500010426</CategoryDescription>
+        </ConstructionCategory>
+        <Locked />
+      </Values>
+    </Asset>
+    <Asset>
+      <Template>ConstructionCategory</Template>
+      <Values>
+        <Standard>
+          <GUID>1500011204</GUID>
+          <Name>NW Diagonal Ornaments</Name>
+          <IconFilename>data/ui/jakob/icon_diagonal_ornaments.png</IconFilename>
+        </Standard>
+        <ConstructionCategory>
+          <BuildingList>
+            <Item>
+              <Building>102099</Building>
+            </Item>
+            <Item>
+              <Building>102849</Building>
+            </Item>
+            <Item>
+              <Building>1500011200</Building>
+            </Item>
+            <Item>
+              <Building>102159</Building>
+            </Item>
+            <Item>
+              <Building>102083</Building>
+            </Item>
+            <Item>
+              <Building>1500011049</Building>
+            </Item>
+          </BuildingList>
+          <CategoryDescription>1500010426</CategoryDescription>
+        </ConstructionCategory>
+        <Locked />
+      </Values>
+    </Asset>
+  </ModOp>
+  <ModOp Type="add" GUID="500069,500068"
+    Path="/Values/ConstructionCategory/BuildingList">
+    <Item>
+      <Building>1500011171</Building>
+    </Item>
+  </ModOp>
+  <ModOp Type="add" GUID="500055,500079"
+    Path="/Values/ConstructionCategory/BuildingList">
+    <Item>
+      <Building>1500011204</Building>
+    </Item>
+  </ModOp>
+</ModOps>
+
+<!-- force cache refresh: 1795872434540 -->

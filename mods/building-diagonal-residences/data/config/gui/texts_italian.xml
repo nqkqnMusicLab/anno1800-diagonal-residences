@@ -2,74 +2,204 @@
   <ModOp Type="add" Path="/TextExport/Texts">
     <Text>
       <!-- TODO translation -->
-      <GUID>1500010401</GUID>
+      <GUID>2146008401</GUID>
       <Text>Diagonal Engineer Residence</Text>
     </Text>
     <Text>
       <!-- TODO translation -->
-      <GUID>1500010402</GUID>
+      <GUID>2146008402</GUID>
       <Text>Diagonal End</Text>
     </Text>
     <Text>
       <!-- TODO translation -->
-      <GUID>1500011494</GUID>
+      <GUID>2146009494</GUID>
       <Text>Diagonal Residences</Text>
     </Text>
     <Text>
       <!-- TODO translation -->
-      <GUID>1500010426</GUID>
+      <GUID>2146008426</GUID>
       <Text>Resist the grid!</Text>
     </Text>
     <Text>
       <!-- TODO translation -->
-      <GUID>1500010424</GUID>
+      <GUID>2146008424</GUID>
       <Text>Use [ShortcutManager ShortcutTooltip(changevariation)] to cycle through variations before you place it. You need to relocate if you want to change an existing building.</Text>
     </Text>
     <Text>
       <!-- TODO translation -->
-      <GUID>1500010425</GUID>
+      <GUID>2146008425</GUID>
       <Text>Use this ornament to prevent people walking through the corners of a diagonal building. Only needed if you have diagonal sides without neighbours.</Text>
     </Text>
     <Text>
       <!-- TODO translation -->
-      <GUID>1500010415</GUID>
+      <GUID>2146008415</GUID>
       <Text>Narrow Residence</Text>
     </Text>
-    <Text>
-      <!-- TODO translation -->
-      <GUID>1500011350</GUID>
+        <Text>
+      <GUID>2146009350</GUID>
       <Text>Narrow Investor</Text>
     </Text>
+    <Text>
+      <GUID>2146009420</GUID>
+      <Text>Narrow Residence (Agricoltori)</Text>
+    </Text>
+    <Text>
+      <GUID>2146009421</GUID>
+      <Text>Narrow Residence (Operai)</Text>
+    </Text>
+    <Text>
+      <GUID>2146009422</GUID>
+      <Text>Narrow Residence (Artigiani)</Text>
+    </Text>
+
     <!-- skin names from skin collection -->
     <Text>
       <!-- TODO translation -->
-      <GUID>1500010306</GUID>
+      <GUID>2146008306</GUID>
       <Text>Green Roofs</Text>
     </Text>
     <Text>
       <!-- TODO translation -->
-      <GUID>1500010307</GUID>
+      <GUID>2146008307</GUID>
       <Text>From 'Colored Roofs, Residences'.</Text>
     </Text>
     <Text>
       <!-- TODO translation -->
-      <GUID>1500010310</GUID>
+      <GUID>2146008310</GUID>
       <Text>Dark Roofs</Text>
     </Text>
     <Text>
       <!-- TODO translation -->
-      <GUID>1500010318</GUID>
+      <GUID>2146008318</GUID>
       <Text>Red Roofs</Text>
     </Text>
     <Text>
       <!-- TODO translation -->
-      <GUID>1500010319</GUID>
+      <GUID>2146008319</GUID>
       <Text>Dark Red Roofs</Text>
     </Text>
     <Text>
       <!-- TODO translation -->
-      <GUID>1500011110</GUID>
+      <GUID>2146009110</GUID>
       <Text>Diagonal Investor Residence</Text>
+    </Text>
+  
+    <!-- diagonal terrace skin names/descriptions (paintbrush) -->
+    <Text>
+      <GUID>2146008560</GUID>
+      <Text>Red roof, 2 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008561</GUID>
+      <Text>Red roof, 3 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008562</GUID>
+      <Text>Black roof, 2 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008563</GUID>
+      <Text>Black roof, 3 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008564</GUID>
+      <Text>Painted walls, 2 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008565</GUID>
+      <Text>Painted walls, 3 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008566</GUID>
+      <Text>Mixed skin, 4 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008567</GUID>
+      <Text>Blue roof, 4 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008568</GUID>
+      <Text>Brick wall, 4 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008569</GUID>
+      <Text>Green roof, 4 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008570</GUID>
+      <Text>Mixed skin, 3 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008571</GUID>
+      <Text>Blue roof, 3 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008572</GUID>
+      <Text>Brick wall, 3 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008573</GUID>
+      <Text>Green roof, 3 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008580</GUID>
+      <Text>Warm red rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008581</GUID>
+      <Text>Warm red rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008582</GUID>
+      <Text>Sleek dark rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008583</GUID>
+      <Text>Sleek dark rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008584</GUID>
+      <Text>Colorful painted facades.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008585</GUID>
+      <Text>Colorful painted facades.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008586</GUID>
+      <Text>A balanced mix of materials.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008587</GUID>
+      <Text>Cool blue rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008588</GUID>
+      <Text>Warm brick facades.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008589</GUID>
+      <Text>Fresh green rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008590</GUID>
+      <Text>A balanced mix of materials.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008591</GUID>
+      <Text>Cool blue rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008592</GUID>
+      <Text>Warm brick facades.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008593</GUID>
+      <Text>Fresh green rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008599</GUID>
+      <Text>Terraced Houses</Text>
     </Text>
   </ModOp>
 </ModOps>

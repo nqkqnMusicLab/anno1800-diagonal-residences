@@ -5,18 +5,21 @@
       <BaseAssetGUID>1010346</BaseAssetGUID>
       <Values>
         <Standard>
-          <GUID>1500010415</GUID>
+          <GUID>2146008415</GUID>
           <Name>Narrow Engineer Residence</Name>
           <IconFilename>data/ui/jakob/icon_narrow_engineers.png</IconFilename>
         </Standard>
-        <Locked />
+        <Locked>
+          <DefaultLockedState>0</DefaultLockedState>
+        </Locked>
         <Blocking />
         <Building>
           <BuildModeRandomRotation>180</BuildModeRandomRotation>
           <SecondPartyRelevant>0</SecondPartyRelevant>
           <!-- change picking asset to this one to ease building -->
-          <PickingAsset>1500010415</PickingAsset>
-          <BuildingCategoryName>1500010426</BuildingCategoryName>
+          <PickingAsset>2146008415</PickingAsset>
+          <BuildingCategoryName>2146008426</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
           <BuildingBlockPool>
             <Single />
             <DontCare />
@@ -109,7 +112,7 @@
           </InfluencedVariationDirection>
         </Building>
         <Constructable>
-          <ConstructionMenuIcon>1500010415</ConstructionMenuIcon>
+          <ConstructionMenuIcon>2146008415</ConstructionMenuIcon>
         </Constructable>
         <Cost>
           <Costs>
@@ -132,7 +135,7 @@
           </Costs>
         </Cost>
         <Upgradable>
-          <NextGUID>1500011350</NextGUID>
+          <NextGUID>2146009350</NextGUID>
           <UpgradeCost>
             <Item>
               <Ingredient>1010196</Ingredient>
@@ -161,32 +164,41 @@
             <Item>
               <Filename>data/jakob/diagonal-engineers/skin-default/3x1.cfg</Filename>
             </Item>
+            <Item>
+              <Filename>data/jakob/diagonal-engineers/skin-default/3x1a.cfg</Filename>
+            </Item>
+            <Item>
+              <Filename>data/jakob/diagonal-engineers/skin-default/3x1b.cfg</Filename>
+            </Item>
+            <Item>
+              <Filename>data/jakob/diagonal-engineers/skin-default/3x1.cfg</Filename>
+            </Item>
           </Variations>
           <Skins>
             <SkinList>
               <Item>
-                <SkinAssetGuid>1500011360</SkinAssetGuid>
+                <SkinAssetGuid>2146009360</SkinAssetGuid>
               </Item>
               <Item>
-                <SkinAssetGuid>1500011361</SkinAssetGuid>
+                <SkinAssetGuid>2146009361</SkinAssetGuid>
               </Item>
               <Item>
-                <SkinAssetGuid>1500011362</SkinAssetGuid>
+                <SkinAssetGuid>2146009362</SkinAssetGuid>
               </Item>
               <Item>
-                <SkinAssetGuid>1500010417</SkinAssetGuid>
+                <SkinAssetGuid>2146008417</SkinAssetGuid>
               </Item>
               <Item>
-                <SkinAssetGuid>1500010418</SkinAssetGuid>
+                <SkinAssetGuid>2146008418</SkinAssetGuid>
               </Item>
               <Item>
-                <SkinAssetGuid>1500010419</SkinAssetGuid>
+                <SkinAssetGuid>2146008419</SkinAssetGuid>
               </Item>
               <Item>
-                <SkinAssetGuid>1500010420</SkinAssetGuid>
+                <SkinAssetGuid>2146008420</SkinAssetGuid>
               </Item>
               <Item>
-                <SkinAssetGuid>1500010421</SkinAssetGuid>
+                <SkinAssetGuid>2146008421</SkinAssetGuid>
               </Item>
             </SkinList>
           </Skins>
@@ -196,11 +208,16 @@
           <UpgradeTargetGUID>0</UpgradeTargetGUID>
         </FloorStackOwner>
         <Residence7>
-          <ResidentsRequiredForUpgrade>13</ResidentsRequiredForUpgrade>
-          <IsBaseResidence>0</IsBaseResidence>
-        </Residence7>
+        <ResidenceStorage>
+          <InputStorageMax>1</InputStorageMax>
+        </ResidenceStorage>
+        <PopulationLevel7>15000003</PopulationLevel7>
+        <ResidentMax>40</ResidentMax>
+        <ResidentsRequiredForUpgrade>13</ResidentsRequiredForUpgrade>
+        <IsBaseResidence>0</IsBaseResidence>
+      </Residence7>
         <UpgradeList>
-          <DefaultBuff>1500010416</DefaultBuff>
+          <DefaultBuff>2146008416</DefaultBuff>
         </UpgradeList>
         <Audio />
       </Values>
@@ -209,22 +226,25 @@
       <BaseAssetGUID>1010347</BaseAssetGUID>
       <Values>
         <Standard>
-          <GUID>1500011350</GUID>
+          <GUID>2146009350</GUID>
           <Name>Narrow Investor Residence</Name>
           <IconFilename>data/ui/jakob/icon_narrow_investors.png</IconFilename>
         </Standard>
         <Text>
-          <TextOverride>1500010415</TextOverride>
+          <TextOverride>2146008415</TextOverride>
         </Text>
-        <Locked />
+        <Locked>
+          <DefaultLockedState>0</DefaultLockedState>
+        </Locked>
         <Blocking />
         <Building>
           <BuildModeRandomRotation>180</BuildModeRandomRotation>
           <SecondPartyRelevant>0</SecondPartyRelevant>
           <AllowChangeVariation>1</AllowChangeVariation>
           <!-- change picking asset to this one to ease building -->
-          <PickingAsset>1500011350</PickingAsset>
-          <BuildingCategoryName>1500010426</BuildingCategoryName>
+          <PickingAsset>2146009350</PickingAsset>
+          <BuildingCategoryName>2146008426</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
           <BuildingBlockPool>
             <Single />
             <DontCare />
@@ -317,7 +337,7 @@
           </InfluencedVariationDirection>
         </Building>
         <Constructable>
-          <ConstructionMenuIcon>1500011350</ConstructionMenuIcon>
+          <ConstructionMenuIcon>2146009350</ConstructionMenuIcon>
         </Constructable>
         <Cost>
           <Costs>
@@ -355,26 +375,32 @@
             <Item>
               <Filename>data/jakob/diagonal-investors/skin-default/3x1b.cfg</Filename>
             </Item>
+            <Item>
+              <Filename>data/jakob/diagonal-investors/skin-default/3x1a.cfg</Filename>
+            </Item>
+            <Item>
+              <Filename>data/jakob/diagonal-investors/skin-default/3x1a.cfg</Filename>
+            </Item>
           </Variations>
           <Skins>
             <SkinList>
               <Item>
-                <SkinAssetGuid>1500011353</SkinAssetGuid>
+                <SkinAssetGuid>2146009353</SkinAssetGuid>
               </Item>
               <Item>
-                <SkinAssetGuid>1500011354</SkinAssetGuid>
+                <SkinAssetGuid>2146009354</SkinAssetGuid>
               </Item>
               <Item>
-                <SkinAssetGuid>1500011355</SkinAssetGuid>
+                <SkinAssetGuid>2146009355</SkinAssetGuid>
               </Item>
               <Item>
-                <SkinAssetGuid>1500011356</SkinAssetGuid>
+                <SkinAssetGuid>2146009356</SkinAssetGuid>
               </Item>
               <Item>
-                <SkinAssetGuid>1500011357</SkinAssetGuid>
+                <SkinAssetGuid>2146009357</SkinAssetGuid>
               </Item>
               <Item>
-                <SkinAssetGuid>1500011358</SkinAssetGuid>
+                <SkinAssetGuid>2146009358</SkinAssetGuid>
               </Item>
             </SkinList>
           </Skins>
@@ -388,11 +414,16 @@
           <ProvidesDifficultyInfluence>0</ProvidesDifficultyInfluence>
         </InfluenceSource>
         <Residence7>
-          <ResidentsRequiredForUpgrade>16</ResidentsRequiredForUpgrade>
-          <IsBaseResidence>0</IsBaseResidence>
-        </Residence7>
+        <ResidenceStorage>
+          <InputStorageMax>1</InputStorageMax>
+        </ResidenceStorage>
+        <PopulationLevel7>15000004</PopulationLevel7>
+        <ResidentMax>50</ResidentMax>
+        <ResidentsRequiredForUpgrade>16</ResidentsRequiredForUpgrade>
+        <IsBaseResidence>0</IsBaseResidence>
+      </Residence7>
         <UpgradeList>
-          <DefaultBuff>1500011352</DefaultBuff>
+          <DefaultBuff>2146009352</DefaultBuff>
         </UpgradeList>
         <Audio />
       </Values>
@@ -405,19 +436,19 @@
       <Template>Skin</Template>
       <Values>
         <Standard>
-          <GUID>1500010417</GUID>
+          <GUID>2146008417</GUID>
           <Name>Engineers, tourist red roofs</Name>
           <IconFilename>data/ui/jakob/icon_tier04_tourist_red.png</IconFilename>
         </Standard>
         <Skin>
-          <SkinName>1500010318</SkinName>
-          <SkinDescription>1500010307</SkinDescription>
+          <SkinName>2146008318</SkinName>
+          <SkinDescription>2146008307</SkinDescription>
           <SkinVariations>
             <Item>
               <FileName>data/jakob/diagonal-engineers/skin1/3x1.cfg</FileName>
             </Item>
           </SkinVariations>
-          <SkinCategoryDescription>1500010426</SkinCategoryDescription>
+          <SkinCategoryDescription>2146008426</SkinCategoryDescription>
         </Skin>
         <Locked>
           <DefaultLockedState>0</DefaultLockedState>
@@ -431,19 +462,19 @@
       <Template>Skin</Template>
       <Values>
         <Standard>
-          <GUID>1500010418</GUID>
+          <GUID>2146008418</GUID>
           <Name>Engineers, dark roofs</Name>
           <IconFilename>data/ui/jakob/icon_tier04_pescatarian_dark.png</IconFilename>
         </Standard>
         <Skin>
-          <SkinName>1500010310</SkinName>
-          <SkinDescription>1500010307</SkinDescription>
+          <SkinName>2146008310</SkinName>
+          <SkinDescription>2146008307</SkinDescription>
           <SkinVariations>
             <Item>
               <FileName>data/jakob/diagonal-engineers/skin2/3x1.cfg</FileName>
             </Item>
           </SkinVariations>
-          <SkinCategoryDescription>1500010426</SkinCategoryDescription>
+          <SkinCategoryDescription>2146008426</SkinCategoryDescription>
         </Skin>
         <Locked>
           <DefaultLockedState>0</DefaultLockedState>
@@ -457,19 +488,19 @@
       <Template>Skin</Template>
       <Values>
         <Standard>
-          <GUID>1500010419</GUID>
+          <GUID>2146008419</GUID>
           <Name>Engineers, bordeaux roofs</Name>
           <IconFilename>data/ui/jakob/icon_tier04_bordeaux.png</IconFilename>
         </Standard>
         <Skin>
-          <SkinName>1500010319</SkinName>
-          <SkinDescription>1500010307</SkinDescription>
+          <SkinName>2146008319</SkinName>
+          <SkinDescription>2146008307</SkinDescription>
           <SkinVariations>
             <Item>
               <FileName>data/jakob/diagonal-engineers/skin3/3x1.cfg</FileName>
             </Item>
           </SkinVariations>
-          <SkinCategoryDescription>1500010426</SkinCategoryDescription>
+          <SkinCategoryDescription>2146008426</SkinCategoryDescription>
         </Skin>
         <Locked>
           <DefaultLockedState>0</DefaultLockedState>
@@ -483,19 +514,19 @@
       <Template>Skin</Template>
       <Values>
         <Standard>
-          <GUID>1500010420</GUID>
+          <GUID>2146008420</GUID>
           <Name>Engineers, investor green roofs</Name>
           <IconFilename>data/ui/jakob/icon_tier04_investor_green.png</IconFilename>
         </Standard>
         <Skin>
-          <SkinName>1500010306</SkinName>
-          <SkinDescription>1500010307</SkinDescription>
+          <SkinName>2146008306</SkinName>
+          <SkinDescription>2146008307</SkinDescription>
           <SkinVariations>
             <Item>
               <FileName>data/jakob/diagonal-engineers/skin4/3x1.cfg</FileName>
             </Item>
           </SkinVariations>
-          <SkinCategoryDescription>1500010426</SkinCategoryDescription>
+          <SkinCategoryDescription>2146008426</SkinCategoryDescription>
         </Skin>
         <Locked>
           <DefaultLockedState>0</DefaultLockedState>
@@ -509,12 +540,12 @@
       <Template>Skin</Template>
       <Values>
         <Standard>
-          <GUID>1500011356</GUID>
+          <GUID>2146009356</GUID>
           <Name>Narrow Red roof, Investors</Name>
           <IconFilename>data/ui/jakob/icon_tier05_tourist_red.png</IconFilename>
         </Standard>
         <Skin>
-          <SkinName>1500010318</SkinName>
+          <SkinName>2146008318</SkinName>
           <SkinDescription>1500010834</SkinDescription>
           <SkinVariations>
             <Item>
@@ -524,7 +555,7 @@
               <FileName>data/jakob/diagonal-investors/skin-red/3x1b.cfg</FileName>
             </Item>
           </SkinVariations>
-          <SkinCategoryDescription>1500010426</SkinCategoryDescription>
+          <SkinCategoryDescription>2146008426</SkinCategoryDescription>
         </Skin>
         <Locked>
           <DefaultLockedState>0</DefaultLockedState>
@@ -538,12 +569,12 @@
       <Template>Skin</Template>
       <Values>
         <Standard>
-          <GUID>1500011357</GUID>
+          <GUID>2146009357</GUID>
           <Name>Narrow Dark roof, Investors</Name>
           <IconFilename>data/ui/jakob/icon_tier05_pescatarian_dark.png</IconFilename>
         </Standard>
         <Skin>
-          <SkinName>1500010310</SkinName>
+          <SkinName>2146008310</SkinName>
           <SkinDescription>1500010834</SkinDescription>
           <SkinVariations>
             <Item>
@@ -553,7 +584,7 @@
               <FileName>data/jakob/diagonal-investors/skin-dark/3x1b.cfg</FileName>
             </Item>
           </SkinVariations>
-          <SkinCategoryDescription>1500010426</SkinCategoryDescription>
+          <SkinCategoryDescription>2146008426</SkinCategoryDescription>
         </Skin>
         <Locked>
           <DefaultLockedState>0</DefaultLockedState>
@@ -567,12 +598,12 @@
       <Template>Skin</Template>
       <Values>
         <Standard>
-          <GUID>1500011358</GUID>
+          <GUID>2146009358</GUID>
           <Name>Narrow Bordeaux roof, Investors</Name>
           <IconFilename>data/ui/jakob/icon_tier05_bordeaux.png</IconFilename>
         </Standard>
         <Skin>
-          <SkinName>1500010319</SkinName>
+          <SkinName>2146008319</SkinName>
           <SkinDescription>1500010834</SkinDescription>
           <SkinVariations>
             <Item>
@@ -600,7 +631,7 @@
       <Template>Skin</Template>
       <Values>
         <Standard>
-          <GUID>1500011360</GUID>
+          <GUID>2146009360</GUID>
           <Name>Narrow Skin Residence T04_S01</Name>
           <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier04_brick.png</IconFilename>
         </Standard>
@@ -625,7 +656,7 @@
       <Template>Skin</Template>
       <Values>
         <Standard>
-          <GUID>1500011361</GUID>
+          <GUID>2146009361</GUID>
           <Name>Narrow Skin Residence T04_S02</Name>
           <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier04_casino.png</IconFilename>
         </Standard>
@@ -650,7 +681,7 @@
       <Template>Skin</Template>
       <Values>
         <Standard>
-          <GUID>1500011362</GUID>
+          <GUID>2146009362</GUID>
           <Name>Narrow Skin Residence T04_S03</Name>
           <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier04_colourful.png</IconFilename>
         </Standard>
@@ -675,7 +706,7 @@
       <Template>Skin</Template>
       <Values>
         <Standard>
-          <GUID>1500011353</GUID>
+          <GUID>2146009353</GUID>
           <Name>Narrow Skin Residence T05_S01</Name>
           <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier05_brick.png</IconFilename>
         </Standard>
@@ -703,7 +734,7 @@
       <Template>Skin</Template>
       <Values>
         <Standard>
-          <GUID>1500011354</GUID>
+          <GUID>2146009354</GUID>
           <Name>Narrow Skin Residence T05_S02</Name>
           <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier05_casino.png</IconFilename>
         </Standard>
@@ -731,7 +762,7 @@
       <Template>Skin</Template>
       <Values>
         <Standard>
-          <GUID>1500011355</GUID>
+          <GUID>2146009355</GUID>
           <Name>Narrow Skin Residence T05_S03</Name>
           <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier05_colourful.png</IconFilename>
         </Standard>
@@ -757,36 +788,529 @@
     </Asset>
   </ModOp>
 
+  <!-- # 3x1 Narrow Residences - Farmer / Worker / Artisan (extends narrow chain downward) -->
+  <ModOp Type="addNextSibling" GUID="1010343">
+    <Asset>
+      <BaseAssetGUID>1010343</BaseAssetGUID>
+      <Values>
+        <Standard>
+          <GUID>2146009420</GUID>
+          <Name>Narrow Farmer Residence</Name>
+          <IconFilename>data/ui/jakob/icon_narrow_farmer.png</IconFilename>
+          <InfoDescription>2146008424</InfoDescription>
+        </Standard>
+        <Locked>
+          <DefaultLockedState>0</DefaultLockedState>
+        </Locked>
+        <Blocking />
+        <Building>
+          <BuildModeRandomRotation>180</BuildModeRandomRotation>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+          <!-- change picking asset to this one to ease building -->
+          <PickingAsset>2146009420</PickingAsset>
+          <BuildingCategoryName>2146008426</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <BuildingBlockPool>
+            <Single />
+            <DontCare />
+            <Corner />
+            <Mid>
+              <Pool>
+                <Item>
+                  <Variation>0</Variation>
+                </Item>
+              </Pool>
+            </Mid>
+            <End />
+            <TCrossing />
+            <Crossing />
+          </BuildingBlockPool>
+          <InfluencedVariationDirection>
+            <Item>
+              <!-- single -->
+              <Direction>0</Direction>
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- end, south-west -->
+              <Direction>1</Direction>
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- end, south-east -->
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- corner, south -->
+              <Direction>2</Direction>
+              <Type>DontCare</Type>
+            </Item>
+            <Item>
+              <!-- end, north-east -->
+              <Direction>1</Direction>
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- mid, south-west to north-east -->
+              <Direction>1</Direction>
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- corner, east -->
+              <Direction>3</Direction>
+              <Type>DontCare</Type>
+            </Item>
+            <Item>
+              <!-- T, front facing south-east -->
+              <Direction>3</Direction>
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- end, north-west -->
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- corner, west -->
+              <Direction>1</Direction>
+              <Type>DontCare</Type>
+            </Item>
+            <Item>
+              <!-- mid, north-west to south-east -->
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- T, front facing south-west  -->
+              <Direction>2</Direction>
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- corner, north -->
+              <Type>DontCare</Type>
+            </Item>
+            <Item>
+              <!-- T, front facing north-west -->
+              <Direction>1</Direction>
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- T, front facing north-east -->
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- crossing -->
+            </Item>
+          </InfluencedVariationDirection>
+        </Building>
+        <Constructable>
+          <ConstructionMenuIcon>2146009420</ConstructionMenuIcon>
+        </Constructable>
+        <Upgradable>
+          <NextGUID>2146009421</NextGUID>
+        </Upgradable>
+        <Object>
+          <Variations>
+            <Item>
+              <Filename>data/jakob/diagonal-farmers/t1_3x1A.cfg</Filename>
+            </Item>
+            <Item>
+              <Filename>data/jakob/diagonal-farmers/t1_3x1A.cfg</Filename>
+            </Item>
+            <Item>
+              <Filename>data/jakob/diagonal-farmers/t1_3x1A.cfg</Filename>
+            </Item>
+            <Item>
+              <Filename>data/jakob/diagonal-farmers/t1_3x1A.cfg</Filename>
+            </Item>
+          </Variations>
+          <Skins>
+            <SkinList />
+          </Skins>
+        </Object>
+        <FloorStackOwner>
+          <!-- disable skyscrapers -->
+          <UpgradeTargetGUID>0</UpgradeTargetGUID>
+        </FloorStackOwner>
+        <Residence7>
+        <ResidenceStorage>
+          <InputStorageMax>1</InputStorageMax>
+        </ResidenceStorage>
+        <PopulationLevel7>15000000</PopulationLevel7>
+        <ResidentMax>10</ResidentMax>
+        <ResidentsRequiredForUpgrade>4</ResidentsRequiredForUpgrade>
+        <IsBaseResidence>0</IsBaseResidence>
+      </Residence7>
+        <Audio />
+      </Values>
+    </Asset>
+  </ModOp>
+  <ModOp Type="addNextSibling" GUID="1010344">
+    <Asset>
+      <BaseAssetGUID>1010344</BaseAssetGUID>
+      <Values>
+        <Standard>
+          <GUID>2146009421</GUID>
+          <Name>Narrow Worker Residence</Name>
+          <IconFilename>data/ui/jakob/icon_narrow_worker.png</IconFilename>
+          <InfoDescription>2146008424</InfoDescription>
+        </Standard>
+        <Locked>
+          <DefaultLockedState>0</DefaultLockedState>
+        </Locked>
+        <Blocking />
+        <Building>
+          <BuildModeRandomRotation>180</BuildModeRandomRotation>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+          <!-- change picking asset to this one to ease building -->
+          <PickingAsset>2146009421</PickingAsset>
+          <BuildingCategoryName>2146008426</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <BuildingBlockPool>
+            <Single />
+            <DontCare />
+            <Corner />
+            <Mid>
+              <Pool>
+                <Item>
+                  <Variation>0</Variation>
+                </Item>
+              </Pool>
+            </Mid>
+            <End />
+            <TCrossing />
+            <Crossing />
+          </BuildingBlockPool>
+          <InfluencedVariationDirection>
+            <Item>
+              <!-- single -->
+              <Direction>0</Direction>
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- end, south-west -->
+              <Direction>1</Direction>
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- end, south-east -->
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- corner, south -->
+              <Direction>2</Direction>
+              <Type>DontCare</Type>
+            </Item>
+            <Item>
+              <!-- end, north-east -->
+              <Direction>1</Direction>
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- mid, south-west to north-east -->
+              <Direction>1</Direction>
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- corner, east -->
+              <Direction>3</Direction>
+              <Type>DontCare</Type>
+            </Item>
+            <Item>
+              <!-- T, front facing south-east -->
+              <Direction>3</Direction>
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- end, north-west -->
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- corner, west -->
+              <Direction>1</Direction>
+              <Type>DontCare</Type>
+            </Item>
+            <Item>
+              <!-- mid, north-west to south-east -->
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- T, front facing south-west  -->
+              <Direction>2</Direction>
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- corner, north -->
+              <Type>DontCare</Type>
+            </Item>
+            <Item>
+              <!-- T, front facing north-west -->
+              <Direction>1</Direction>
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- T, front facing north-east -->
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- crossing -->
+            </Item>
+          </InfluencedVariationDirection>
+        </Building>
+        <Constructable>
+          <ConstructionMenuIcon>2146009421</ConstructionMenuIcon>
+        </Constructable>
+        <Upgradable>
+          <NextGUID>2146009422</NextGUID>
+        </Upgradable>
+        <Object>
+          <Variations>
+            <Item>
+              <Filename>data/jakob/diagonal-workers/t2_3x1A.cfg</Filename>
+            </Item>
+            <Item>
+              <Filename>data/jakob/diagonal-workers/t2_3x1B.cfg</Filename>
+            </Item>
+            <Item>
+              <Filename>data/jakob/diagonal-workers/t2_3x1A.cfg</Filename>
+            </Item>
+            <Item>
+              <Filename>data/jakob/diagonal-workers/t2_3x1A.cfg</Filename>
+            </Item>
+          </Variations>
+          <Skins>
+            <SkinList />
+          </Skins>
+        </Object>
+        <FloorStackOwner>
+          <!-- disable skyscrapers -->
+          <UpgradeTargetGUID>0</UpgradeTargetGUID>
+        </FloorStackOwner>
+        <Residence7>
+        <ResidenceStorage>
+          <InputStorageMax>1</InputStorageMax>
+        </ResidenceStorage>
+        <PopulationLevel7>15000001</PopulationLevel7>
+        <ResidentMax>20</ResidentMax>
+        <ResidentsRequiredForUpgrade>7</ResidentsRequiredForUpgrade>
+        <IsBaseResidence>0</IsBaseResidence>
+      </Residence7>
+        <Audio />
+      </Values>
+    </Asset>
+  </ModOp>
+  <ModOp Type="addNextSibling" GUID="1010345">
+    <Asset>
+      <BaseAssetGUID>1010345</BaseAssetGUID>
+      <Values>
+        <Standard>
+          <GUID>2146009422</GUID>
+          <Name>Narrow Artisan Residence</Name>
+          <IconFilename>data/ui/jakob/icon_narrow_artisan.png</IconFilename>
+          <InfoDescription>2146008424</InfoDescription>
+        </Standard>
+        <Locked>
+          <DefaultLockedState>0</DefaultLockedState>
+        </Locked>
+        <Blocking />
+        <Building>
+          <BuildModeRandomRotation>180</BuildModeRandomRotation>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+          <!-- change picking asset to this one to ease building -->
+          <PickingAsset>2146009422</PickingAsset>
+          <BuildingCategoryName>2146008426</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <BuildingBlockPool>
+            <Single />
+            <DontCare />
+            <Corner />
+            <Mid>
+              <Pool>
+                <Item>
+                  <Variation>0</Variation>
+                </Item>
+              </Pool>
+            </Mid>
+            <End />
+            <TCrossing />
+            <Crossing />
+          </BuildingBlockPool>
+          <InfluencedVariationDirection>
+            <Item>
+              <!-- single -->
+              <Direction>0</Direction>
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- end, south-west -->
+              <Direction>1</Direction>
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- end, south-east -->
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- corner, south -->
+              <Direction>2</Direction>
+              <Type>DontCare</Type>
+            </Item>
+            <Item>
+              <!-- end, north-east -->
+              <Direction>1</Direction>
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- mid, south-west to north-east -->
+              <Direction>1</Direction>
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- corner, east -->
+              <Direction>3</Direction>
+              <Type>DontCare</Type>
+            </Item>
+            <Item>
+              <!-- T, front facing south-east -->
+              <Direction>3</Direction>
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- end, north-west -->
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- corner, west -->
+              <Direction>1</Direction>
+              <Type>DontCare</Type>
+            </Item>
+            <Item>
+              <!-- mid, north-west to south-east -->
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- T, front facing south-west  -->
+              <Direction>2</Direction>
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- corner, north -->
+              <Type>DontCare</Type>
+            </Item>
+            <Item>
+              <!-- T, front facing north-west -->
+              <Direction>1</Direction>
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- T, front facing north-east -->
+              <Type>Mid</Type>
+            </Item>
+            <Item>
+              <!-- crossing -->
+            </Item>
+          </InfluencedVariationDirection>
+        </Building>
+        <Constructable>
+          <ConstructionMenuIcon>2146009422</ConstructionMenuIcon>
+        </Constructable>
+        <Upgradable>
+          <NextGUID>2146008415</NextGUID>
+        </Upgradable>
+        <Object>
+          <Variations>
+            <Item>
+              <Filename>data/jakob/diagonal-artisans/3x1A.cfg</Filename>
+            </Item>
+            <Item>
+              <Filename>data/jakob/diagonal-artisans/3x1B.cfg</Filename>
+            </Item>
+            <Item>
+              <Filename>data/jakob/diagonal-artisans/3x1C.cfg</Filename>
+            </Item>
+            <Item>
+              <Filename>data/jakob/diagonal-artisans/3x1D.cfg</Filename>
+            </Item>
+          </Variations>
+          <Skins>
+            <SkinList />
+          </Skins>
+        </Object>
+        <FloorStackOwner>
+          <!-- disable skyscrapers -->
+          <UpgradeTargetGUID>0</UpgradeTargetGUID>
+        </FloorStackOwner>
+        <Residence7>
+        <ResidenceStorage>
+          <InputStorageMax>1</InputStorageMax>
+        </ResidenceStorage>
+        <PopulationLevel7>15000002</PopulationLevel7>
+        <ResidentMax>30</ResidentMax>
+        <ResidentsRequiredForUpgrade>10</ResidentsRequiredForUpgrade>
+        <IsBaseResidence>0</IsBaseResidence>
+      </Residence7>
+        <Audio />
+      </Values>
+    </Asset>
+  </ModOp>
+
   <!-- # Feedback -->
   <Group>
     <!-- add neighbor influences -->
-    <ModOp Type="add" GUID="1010346,1010347" Path="/Values/Building/InfluencedByNeighbors">
+    <ModOp Type="add" GUID="1010346,1010347" Path="/Values/Building/InfluencedByNeighbors" AllowNoMatch="1">
       <Item>
-        <Building>1500010415</Building>
+        <Building>2146008415</Building>
       </Item>
       <Item>
-        <Building>1500011350</Building>
+        <Building>2146009350</Building>
+      </Item>
+    </ModOp>
+    <ModOp Type="add" GUID="1010343,1010344,1010345" Path="/Values/Building/InfluencedByNeighbors" AllowNoMatch="1">
+      <Item>
+        <Building>2146009420</Building>
+      </Item>
+      <Item>
+        <Building>2146009421</Building>
+      </Item>
+      <Item>
+        <Building>2146009422</Building>
       </Item>
     </ModOp>
     <!-- add spawn feeback -->
     <ModOp Type="add" GUID="2001091" Path="/Values/FeedbackBuildingGroup/Buildings">
       <Item>
-        <Building>1500010415</Building>
+        <Building>2146008415</Building>
+      </Item>
+      <Item>
+        <Building>2146009420</Building>
+      </Item>
+      <Item>
+        <Building>2146009421</Building>
+      </Item>
+      <Item>
+        <Building>2146009422</Building>
       </Item>
     </ModOp>
     <ModOp Type="add" GUID="2001092" Path="/Values/FeedbackBuildingGroup/Buildings">
       <Item>
-        <Building>1500011350</Building>
+        <Building>2146009350</Building>
       </Item>
     </ModOp>
     <!-- add to neighbor feature for upgrade -->
     <ModOp Type="add" GUID="7233"
       Path="/Values/ResidenceUpgradeFeature/BuildingsExcludedFromDefaultVariationRule">
       <Item>
-        <Building>1500010415</Building>
+        <Building>2146008415</Building>
       </Item>
       <Item>
-        <Building>1500011350</Building>
+        <Building>2146009350</Building>
+      </Item>
+      <Item>
+        <Building>2146009420</Building>
+      </Item>
+      <Item>
+        <Building>2146009421</Building>
+      </Item>
+      <Item>
+        <Building>2146009422</Building>
       </Item>
     </ModOp>
   </Group>
@@ -797,14 +1321,14 @@
       <Template>TownhallBuff</Template>
       <Values>
         <Standard>
-          <GUID>1500010416</GUID>
+          <GUID>2146008416</GUID>
           <Name>1/3 Engineer Pop</Name>
           <IconFilename>data/ui/jakob/icon_diagonal_engineers.png</IconFilename>
         </Standard>
         <ItemEffect>
           <EffectTargets>
             <Item>
-              <GUID>1500010415</GUID>
+              <GUID>2146008415</GUID>
             </Item>
           </EffectTargets>
         </ItemEffect>
@@ -890,14 +1414,14 @@
       <Template>TownhallBuff</Template>
       <Values>
         <Standard>
-          <GUID>1500011352</GUID>
+          <GUID>2146009352</GUID>
           <Name>1/3 Investor Pop</Name>
           <IconFilename>data/ui/jakob/icon_narrow_investors.png</IconFilename>
         </Standard>
         <ItemEffect>
           <EffectTargets>
             <Item>
-              <GUID>1500011350</GUID>
+              <GUID>2146009350</GUID>
             </Item>
           </EffectTargets>
         </ItemEffect>
@@ -984,7 +1508,7 @@
   <ModOp GUID="15000004" Type="add"
     Path="/Values/PopulationLevel7/PopulationInputs/Item/RequiredBuildings[Item/RequiredBuilding='1010347']">
     <Item>
-      <RequiredBuilding>1500011350</RequiredBuilding>
+      <RequiredBuilding>2146009350</RequiredBuilding>
     </Item>
   </ModOp>
 </ModOps>

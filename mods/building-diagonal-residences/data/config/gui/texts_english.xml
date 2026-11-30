@@ -1,61 +1,919 @@
 <ModOps>
   <ModOp Type="add" Path="/TextExport/Texts">
     <Text>
-      <GUID>1500010401</GUID>
+      <GUID>2146008401</GUID>
       <Text>Diagonal House (Engineers)</Text>
     </Text>
     <Text>
-      <GUID>1500010402</GUID>
+      <GUID>2146008402</GUID>
       <Text>Diagonal End</Text>
     </Text>
     <Text>
-      <GUID>1500011494</GUID>
+      <GUID>2146009494</GUID>
       <Text>Diagonal Buildings</Text>
     </Text>
     <Text>
-      <GUID>1500010426</GUID>
-      <Text>Diagonal Residences (Jakob)</Text>
+      <GUID>2146008426</GUID>
+      <Text>Diagonal Residences (DrRobert)</Text>
     </Text>
     <Text>
-      <GUID>1500010424</GUID>
+      <GUID>2146008424</GUID>
       <Text>Use [ShortcutManager ShortcutTooltip(changevariation)] to cycle through variations before you place it. You need to relocate if you want to change an existing building.</Text>
     </Text>
     <Text>
-      <GUID>1500010425</GUID>
+      <GUID>2146008425</GUID>
       <Text>Use this ornament to prevent people walking through the corners of a diagonal building. Only needed if you have diagonal sides without neighbours.</Text>
     </Text>
     <Text>
-      <GUID>1500010415</GUID>
+      <GUID>2146008415</GUID>
       <Text>Narrow House (Engineers)</Text>
     </Text>
-    <Text>
-      <GUID>1500011350</GUID>
+        <Text>
+      <GUID>2146009350</GUID>
       <Text>Narrow House (Investors)</Text>
     </Text>
+    <Text>
+      <GUID>2146009420</GUID>
+      <Text>Narrow House (Farmers)</Text>
+    </Text>
+    <Text>
+      <GUID>2146009421</GUID>
+      <Text>Narrow House (Workers)</Text>
+    </Text>
+    <Text>
+      <GUID>2146009422</GUID>
+      <Text>Narrow House (Artisans)</Text>
+    </Text>
+
     <!-- skin names from skin collection -->
     <Text>
-      <GUID>1500010306</GUID>
+      <GUID>2146008306</GUID>
       <Text>Green Roofs</Text>
     </Text>
     <Text>
-      <GUID>1500010307</GUID>
+      <GUID>2146008307</GUID>
       <Text>From 'Colored Roofs, Residences'.</Text>
     </Text>
     <Text>
-      <GUID>1500010310</GUID>
+      <GUID>2146008310</GUID>
       <Text>Dark Roofs</Text>
     </Text>
     <Text>
-      <GUID>1500010318</GUID>
+      <GUID>2146008318</GUID>
       <Text>Red Roofs</Text>
     </Text>
     <Text>
-      <GUID>1500010319</GUID>
+      <GUID>2146008319</GUID>
       <Text>Dark Red Roofs</Text>
     </Text>
     <Text>
-      <GUID>1500011110</GUID>
+      <GUID>2146009110</GUID>
       <Text>Diagonal House (Investors)</Text>
     </Text>
+    <Text>
+      <GUID>2146008301</GUID>
+      <Text>Diagonal House (Artisans)</Text>
+    </Text>
+    <Text>
+      <GUID>2146008302</GUID>
+      <Text>Narrow House (Artisans)</Text>
+    </Text>
+    <Text>
+      <GUID>2146008201</GUID>
+      <Text>Diagonal House (Workers)</Text>
+    </Text>
+    <Text>
+      <GUID>2146008101</GUID>
+      <Text>Diagonal House (Farmers)</Text>
+    </Text>
+    <Text>
+      <GUID>2146008501</GUID>
+      <Text>Diagonal Terraced House (Workers L1)</Text>
+    </Text>
+    <Text>
+      <GUID>2146008502</GUID>
+      <Text>Diagonal Terraced House (Workers L2)</Text>
+    </Text>
+    <Text>
+      <GUID>2146008503</GUID>
+      <Text>Diagonal Terraced House (Artisans L1)</Text>
+    </Text>
+    <Text>
+      <GUID>2146008504</GUID>
+      <Text>Diagonal Terraced House (Artisans L2)</Text>
+    </Text>
+    <Text>
+      <GUID>2146009201</GUID>
+      <Text>Diagonal Skyscraper (Engineers L1)</Text>
+    </Text>
+    <Text>
+      <GUID>2146009202</GUID>
+      <Text>Diagonal Skyscraper (Engineers L2)</Text>
+    </Text>
+    <Text>
+      <GUID>2146009203</GUID>
+      <Text>Diagonal Skyscraper (Engineers L3)</Text>
+    </Text>
+    <Text>
+      <GUID>2146009204</GUID>
+      <Text>Diagonal Skyscraper (Investors L1)</Text>
+    </Text>
+    <Text>
+      <GUID>2146009205</GUID>
+      <Text>Diagonal Skyscraper (Investors L2)</Text>
+    </Text>
+    <Text>
+      <GUID>2146009206</GUID>
+      <Text>Diagonal Skyscraper (Investors L3)</Text>
+    </Text>
+    <Text>
+      <GUID>2146009207</GUID>
+      <Text>Diagonal Skyscraper (Investors L4)</Text>
+    </Text>
+    <Text>
+      <GUID>2146009208</GUID>
+      <Text>Diagonal Skyscraper (Investors L5)</Text>
+    </Text>
+    <Text>
+      <GUID>2146008431</GUID>
+      <Text>Farmer End Ornament</Text>
+    </Text>
+    <Text>
+      <GUID>2146008432</GUID>
+      <Text>Worker End Ornament</Text>
+    </Text>
+    <Text>
+      <GUID>2146008434</GUID>
+      <Text>Tier 1 (Farmer) ground finish for the diagonal end ornament.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008435</GUID>
+      <Text>Tier 2 (Worker) ground finish for the diagonal end ornament.</Text>
+    </Text>
+      <Text><GUID>2146009510</GUID><Text>Diagonal Residences</Text></Text><Text><GUID>2146009511</GUID><Text>Diagonal Residences</Text></Text><Text><GUID>2146009512</GUID><Text>Diagonal Residences</Text></Text><Text><GUID>2146009513</GUID><Text>Diagonal Residences</Text></Text><Text><GUID>2146009514</GUID><Text>Diagonal Residences</Text></Text><Text><GUID>2146009515</GUID><Text>Diagonal Residences</Text></Text>
+      <Text><GUID>2146009170</GUID><Text>Worker Endpiece</Text></Text><Text><GUID>2146009180</GUID><Text>Worker style diagonal endpiece</Text></Text><Text><GUID>2146009171</GUID><Text>Artisan Endpiece</Text></Text><Text><GUID>2146009181</GUID><Text>Artisan style diagonal endpiece</Text></Text><Text><GUID>2146009172</GUID><Text>Engineer Endpiece</Text></Text><Text><GUID>2146009182</GUID><Text>Engineer style diagonal endpiece</Text></Text><Text><GUID>2146009173</GUID><Text>Investor Endpiece</Text></Text><Text><GUID>2146009183</GUID><Text>Investor style diagonal endpiece</Text></Text>
+      <Text><GUID>2146009520</GUID><Text>Diagonal residence variants.</Text></Text>
+    <Text><GUID>2146009521</GUID><Text>Diagonal residence variants.</Text></Text>
+    <Text><GUID>2146009522</GUID><Text>Diagonal residence variants.</Text></Text>
+    <Text><GUID>2146009523</GUID><Text>Diagonal residence variants.</Text></Text>
+    <Text><GUID>2146009524</GUID><Text>Diagonal residence variants.</Text></Text>
+    <Text><GUID>2146009525</GUID><Text>Diagonal residence variants.</Text></Text>
+    <Text>
+      <GUID>2146008403</GUID>
+      <Text>Diagonal Artisan - Diagonal</Text>
+    </Text>
+    <Text>
+      <GUID>2146008404</GUID>
+      <Text>Diagonal Engineer - Diagonal</Text>
+    </Text>
+    <Text>
+      <GUID>2146008405</GUID>
+      <Text>Diagonal Investor - Diagonal</Text>
+    </Text>
+    <Text>
+      <GUID>2146008505</GUID>
+      <Text>Diagonal Investor - Large Diagonal</Text>
+    </Text>
+    <Text>
+      <GUID>2146008601</GUID>
+      <Text>Diagonal Farmer - Sharp Left</Text>
+    </Text>
+    <Text>
+      <GUID>2146008602</GUID>
+      <Text>Diagonal Worker - Sharp Left</Text>
+    </Text>
+    <Text>
+      <GUID>2146008603</GUID>
+      <Text>Diagonal Artisan - Sharp Left</Text>
+    </Text>
+    <Text>
+      <GUID>2146008604</GUID>
+      <Text>Diagonal Engineer - Sharp Left</Text>
+    </Text>
+    <Text>
+      <GUID>2146008605</GUID>
+      <Text>Diagonal Investor - Sharp Left</Text>
+    </Text>
+    <Text>
+      <GUID>2146008701</GUID>
+      <Text>Diagonal Farmer - Sharp Right</Text>
+    </Text>
+    <Text>
+      <GUID>2146008702</GUID>
+      <Text>Diagonal Worker - Sharp Right</Text>
+    </Text>
+    <Text>
+      <GUID>2146008703</GUID>
+      <Text>Diagonal Artisan - Sharp Right</Text>
+    </Text>
+    <Text>
+      <GUID>2146008704</GUID>
+      <Text>Diagonal Engineer - Sharp Right</Text>
+    </Text>
+    <Text>
+      <GUID>2146008705</GUID>
+      <Text>Diagonal Investor - Sharp Right</Text>
+    </Text>
+    <Text>
+      <GUID>2146008801</GUID>
+      <Text>Diagonal Farmer - Wide Left</Text>
+    </Text>
+    <Text>
+      <GUID>2146008802</GUID>
+      <Text>Diagonal Worker - Wide Left</Text>
+    </Text>
+    <Text>
+      <GUID>2146008803</GUID>
+      <Text>Diagonal Artisan - Wide Left</Text>
+    </Text>
+    <Text>
+      <GUID>2146008804</GUID>
+      <Text>Diagonal Engineer - Wide Left</Text>
+    </Text>
+    <Text>
+      <GUID>2146008805</GUID>
+      <Text>Diagonal Investor - Wide Left</Text>
+    </Text>
+    <Text>
+      <GUID>2146008901</GUID>
+      <Text>Diagonal Farmer - Wide Right</Text>
+    </Text>
+    <Text>
+      <GUID>2146008902</GUID>
+      <Text>Diagonal Worker - Wide Right</Text>
+    </Text>
+    <Text>
+      <GUID>2146008903</GUID>
+      <Text>Diagonal Artisan - Wide Right</Text>
+    </Text>
+    <Text>
+      <GUID>2146008904</GUID>
+      <Text>Diagonal Engineer - Wide Right</Text>
+    </Text>
+    <Text>
+      <GUID>2146008905</GUID>
+      <Text>Diagonal Investor - Wide Right</Text>
+    </Text>
+    <Text>
+      <GUID>2146009001</GUID>
+      <Text>Diagonal Endpiece</Text>
+    </Text>
+    <Text>
+      <GUID>2146009002</GUID>
+      <Text>Diagonal Worker - endpiece</Text>
+    </Text>
+    <Text>
+      <GUID>2146009003</GUID>
+      <Text>Diagonal Artisan - endpiece</Text>
+    </Text>
+    <Text>
+      <GUID>2146009004</GUID>
+      <Text>Diagonal Engineer - endpiece</Text>
+    </Text>
+    <Text>
+      <GUID>2146009005</GUID>
+      <Text>Diagonal Investor - endpiece</Text>
+    </Text>
+    <Text>
+      <GUID>2146009401</GUID>
+      <Text>Diagonal Farmer - Diagonal</Text>
+    </Text>
+    <Text>
+      <GUID>2146009402</GUID>
+      <Text>Diagonal Worker - Diagonal</Text>
+    </Text>
+    <Text>
+      <GUID>2146009411</GUID>
+      <Text>Diagonal Farmer - Large Diagonal</Text>
+    </Text>
+    <Text>
+      <GUID>2146009412</GUID>
+      <Text>Diagonal Worker - Large Diagonal</Text>
+    </Text>
+    <Text>
+      <GUID>2146009413</GUID>
+      <Text>Diagonal Artisan - Large Diagonal</Text>
+    </Text>
+    <Text>
+      <GUID>2146009414</GUID>
+      <Text>Diagonal Engineer - Large Diagonal</Text>
+    </Text>
+
+    <!-- diagonal terrace skin names/descriptions (paintbrush) -->
+    <Text>
+      <GUID>2146008560</GUID>
+      <Text>Red roof</Text>
+    </Text>
+    <Text>
+      <GUID>2146008561</GUID>
+      <Text>Red roof, 3 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008562</GUID>
+      <Text>Black roof</Text>
+    </Text>
+    <Text>
+      <GUID>2146008563</GUID>
+      <Text>Black roof, 3 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008564</GUID>
+      <Text>Painted walls</Text>
+    </Text>
+    <Text>
+      <GUID>2146008565</GUID>
+      <Text>Painted walls, 3 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008566</GUID>
+      <Text>Mixed skin, 4 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008567</GUID>
+      <Text>Blue roof, 4 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008568</GUID>
+      <Text>Brick wall, 4 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008569</GUID>
+      <Text>Green roof, 4 floors</Text>
+    </Text>
+    <Text>
+      <GUID>2146008570</GUID>
+      <Text>Mixed skin</Text>
+    </Text>
+    <Text>
+      <GUID>2146008571</GUID>
+      <Text>Blue roof</Text>
+    </Text>
+    <Text>
+      <GUID>2146008572</GUID>
+      <Text>Brick wall</Text>
+    </Text>
+    <Text>
+      <GUID>2146008573</GUID>
+      <Text>Green roof</Text>
+    </Text>
+    <Text>
+      <GUID>2146008580</GUID>
+      <Text>Warm red rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008581</GUID>
+      <Text>Warm red rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008582</GUID>
+      <Text>Sleek dark rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008583</GUID>
+      <Text>Sleek dark rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008584</GUID>
+      <Text>Colorful painted facades.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008585</GUID>
+      <Text>Colorful painted facades.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008586</GUID>
+      <Text>A balanced mix of materials.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008587</GUID>
+      <Text>Cool blue rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008588</GUID>
+      <Text>Warm brick facades.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008589</GUID>
+      <Text>Fresh green rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008590</GUID>
+      <Text>A balanced mix of materials.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008591</GUID>
+      <Text>Cool blue rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008592</GUID>
+      <Text>Warm brick facades.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008593</GUID>
+      <Text>Fresh green rooftops.</Text>
+    </Text>
+    <Text>
+      <GUID>2146008599</GUID>
+      <Text>Terraced Houses</Text>
+    </Text>
+      <Text>
+      <GUID>2146009720</GUID>
+      <Text>Estate skin 1 for the diagonal terraced worker residence (2 floors); matches 2001006304.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009740</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009722</GUID>
+      <Text>Estate skin 2 for the diagonal terraced worker residence (2 floors); matches 2001006305.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009742</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009724</GUID>
+      <Text>Estate skin 3 for the diagonal terraced worker residence (2 floors); matches 2001006306.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009744</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009726</GUID>
+      <Text>Estate skin 4 for the diagonal terraced worker residence (2 floors); matches 2001006307.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009746</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009728</GUID>
+      <Text>Estate skin 5 for the diagonal terraced worker residence (2 floors); matches 2001006308.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009748</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009721</GUID>
+      <Text>Estate skin 1 for the diagonal terraced worker residence (3 floors); matches 2001006304.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009741</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009723</GUID>
+      <Text>Estate skin 2 for the diagonal terraced worker residence (3 floors); matches 2001006305.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009743</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009725</GUID>
+      <Text>Estate skin 3 for the diagonal terraced worker residence (3 floors); matches 2001006306.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009745</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009727</GUID>
+      <Text>Estate skin 4 for the diagonal terraced worker residence (3 floors); matches 2001006307.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009747</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009729</GUID>
+      <Text>Estate skin 5 for the diagonal terraced worker residence (3 floors); matches 2001006308.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009749</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009730</GUID>
+      <Text>Estate skin 1 for the diagonal terraced artisan residence</Text>
+    </Text>
+    <Text>
+      <GUID>2146009750</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009732</GUID>
+      <Text>Estate skin 2 for the diagonal terraced artisan residence</Text>
+    </Text>
+    <Text>
+      <GUID>2146009752</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009734</GUID>
+      <Text>Estate skin 3 for the diagonal terraced artisan residence</Text>
+    </Text>
+    <Text>
+      <GUID>2146009754</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009736</GUID>
+      <Text>Estate skin 4 for the diagonal terraced artisan residence</Text>
+    </Text>
+    <Text>
+      <GUID>2146009756</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009738</GUID>
+      <Text>Estate skin 5 for the diagonal terraced artisan residence</Text>
+    </Text>
+    <Text>
+      <GUID>2146009758</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009731</GUID>
+      <Text>Estate skin 1 for the diagonal terraced artisan residence (4f); matches 2001006617.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009751</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009733</GUID>
+      <Text>Estate skin 2 for the diagonal terraced artisan residence (4f); matches 2001006618.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009753</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009735</GUID>
+      <Text>Estate skin 3 for the diagonal terraced artisan residence (4f); matches 2001006619.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009755</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009737</GUID>
+      <Text>Estate skin 4 for the diagonal terraced artisan residence (4f); matches 2001006620.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009757</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009739</GUID>
+      <Text>Estate skin 5 for the diagonal terraced artisan residence (4f); matches 2001006621.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009759</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009800</GUID>
+      <Text>Remixed worker estate atlas skin 1 (mix1) for the diagonal terraced worker residence (2 floors).</Text>
+    </Text>
+    <Text>
+      <GUID>2146009801</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009802</GUID>
+      <Text>Remixed worker estate atlas skin 2 (mix2)</Text>
+    </Text>
+    <Text>
+      <GUID>2146009803</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009804</GUID>
+      <Text>Remixed worker estate atlas skin 3 (mix3) for the diagonal terraced worker residence (2 floors).</Text>
+    </Text>
+    <Text>
+      <GUID>2146009805</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009806</GUID>
+      <Text>Remixed worker estate atlas skin 4 (mix4)</Text>
+    </Text>
+    <Text>
+      <GUID>2146009807</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009808</GUID>
+      <Text>Remixed worker estate atlas skin 5 (mix5) for the diagonal terraced worker residence (2 floors).</Text>
+    </Text>
+    <Text>
+      <GUID>2146009809</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009810</GUID>
+      <Text>Remixed worker estate atlas skin 6 (mix6)</Text>
+    </Text>
+    <Text>
+      <GUID>2146009811</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009812</GUID>
+      <Text>Remixed worker estate atlas skin 7 (mix7)</Text>
+    </Text>
+    <Text>
+      <GUID>2146009813</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009814</GUID>
+      <Text>Remixed worker estate atlas skin 8 (mix8)</Text>
+    </Text>
+    <Text>
+      <GUID>2146009815</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009816</GUID>
+      <Text>Remixed worker estate atlas skin 1 (mix1) for the diagonal terraced worker residence (3 floors).</Text>
+    </Text>
+    <Text>
+      <GUID>2146009817</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009818</GUID>
+      <Text>Remixed worker estate atlas skin 2 (mix2) for the diagonal terraced worker residence (3 floors).</Text>
+    </Text>
+    <Text>
+      <GUID>2146009819</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009820</GUID>
+      <Text>Remixed worker estate atlas skin 3 (mix3) for the diagonal terraced worker residence (3 floors).</Text>
+    </Text>
+    <Text>
+      <GUID>2146009821</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009822</GUID>
+      <Text>Remixed worker estate atlas skin 4 (mix4) for the diagonal terraced worker residence (3 floors).</Text>
+    </Text>
+    <Text>
+      <GUID>2146009823</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009824</GUID>
+      <Text>Remixed worker estate atlas skin 5 (mix5) for the diagonal terraced worker residence (3 floors).</Text>
+    </Text>
+    <Text>
+      <GUID>2146009825</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009826</GUID>
+      <Text>Remixed worker estate atlas skin 6 (mix6) for the diagonal terraced worker residence (3 floors).</Text>
+    </Text>
+    <Text>
+      <GUID>2146009827</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009828</GUID>
+      <Text>Remixed worker estate atlas skin 7 (mix7) for the diagonal terraced worker residence (3 floors).</Text>
+    </Text>
+    <Text>
+      <GUID>2146009829</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009830</GUID>
+      <Text>Remixed worker estate atlas skin 8 (mix8) for the diagonal terraced worker residence (3 floors).</Text>
+    </Text>
+    <Text>
+      <GUID>2146009831</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009832</GUID>
+      <Text>Remixed artisan estate atlas skin 1 (amix1) for the diagonal terraced artisan residence</Text>
+    </Text>
+    <Text>
+      <GUID>2146009833</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009834</GUID>
+      <Text>Remixed artisan estate atlas skin 2 (amix2) for the diagonal terraced artisan residence</Text>
+    </Text>
+    <Text>
+      <GUID>2146009835</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009836</GUID>
+      <Text>Remixed artisan estate atlas skin 3 (amix3) for the diagonal terraced artisan residence</Text>
+    </Text>
+    <Text>
+      <GUID>2146009837</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009838</GUID>
+      <Text>Remixed artisan estate atlas skin 4 (amix4) for the diagonal terraced artisan residence</Text>
+    </Text>
+    <Text>
+      <GUID>2146009839</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009840</GUID>
+      <Text>Remixed artisan estate atlas skin 5 (amix5) for the diagonal terraced artisan residence</Text>
+    </Text>
+    <Text>
+      <GUID>2146009841</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009842</GUID>
+      <Text>Remixed artisan estate atlas skin 6 (amix6) for the diagonal terraced artisan residence</Text>
+    </Text>
+    <Text>
+      <GUID>2146009843</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009844</GUID>
+      <Text>Remixed artisan estate atlas skin 7 (amix7) for the diagonal terraced artisan residence</Text>
+    </Text>
+    <Text>
+      <GUID>2146009845</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009846</GUID>
+      <Text>Remixed artisan estate atlas skin 8 (amix8) for the diagonal terraced artisan residence</Text>
+    </Text>
+    <Text>
+      <GUID>2146009847</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009848</GUID>
+      <Text>Remixed artisan estate atlas skin 1 (amix1) for the diagonal terraced artisan residence (4f).</Text>
+    </Text>
+    <Text>
+      <GUID>2146009849</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009850</GUID>
+      <Text>Remixed artisan estate atlas skin 2 (amix2) for the diagonal terraced artisan residence (4f).</Text>
+    </Text>
+    <Text>
+      <GUID>2146009851</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009852</GUID>
+      <Text>Remixed artisan estate atlas skin 3 (amix3) for the diagonal terraced artisan residence (4f).</Text>
+    </Text>
+    <Text>
+      <GUID>2146009853</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009854</GUID>
+      <Text>Remixed artisan estate atlas skin 4 (amix4) for the diagonal terraced artisan residence (4f).</Text>
+    </Text>
+    <Text>
+      <GUID>2146009855</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009856</GUID>
+      <Text>Remixed artisan estate atlas skin 5 (amix5) for the diagonal terraced artisan residence (4f).</Text>
+    </Text>
+    <Text>
+      <GUID>2146009857</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009858</GUID>
+      <Text>Remixed artisan estate atlas skin 6 (amix6) for the diagonal terraced artisan residence (4f).</Text>
+    </Text>
+    <Text>
+      <GUID>2146009859</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009860</GUID>
+      <Text>Remixed artisan estate atlas skin 7 (amix7) for the diagonal terraced artisan residence (4f).</Text>
+    </Text>
+    <Text>
+      <GUID>2146009861</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009862</GUID>
+      <Text>Remixed artisan estate atlas skin 8 (amix8) for the diagonal terraced artisan residence (4f).</Text>
+    </Text>
+    <Text>
+      <GUID>2146009863</GUID>
+      <Text>Cosmetic variant for the diagonal terraced residences.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009950</GUID>
+      <Text>Estate Mix A (skin03 walls)</Text>
+    </Text>
+    <Text>
+      <GUID>2146009951</GUID>
+      <Text>Worker house with skin03-style walls, regular roof and trim.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009952</GUID>
+      <Text>Estate Mix C (skin03 body + brickwall)</Text>
+    </Text>
+    <Text>
+      <GUID>2146009953</GUID>
+      <Text>Worker house with skin03 body textures and dark brick wall elements.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009954</GUID>
+      <Text>Artisan Estate Mix A (skin03 roofs)</Text>
+    </Text>
+    <Text>
+      <GUID>2146009955</GUID>
+      <Text>Artisan house with skin03-style roofs, regular walls.</Text>
+    </Text>
+    <Text>
+      <GUID>2146009956</GUID>
+      <Text>Artisan Estate Mix C (skin03 walls)</Text>
+    </Text>
+    <Text>
+      <GUID>2146009957</GUID>
+      <Text>Artisan house with skin03-style walls, regular roofs.</Text>
+    </Text>
+</ModOp>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <!-- recolor skin "UI Test Farmer Tint" texts (make_recolor_skin.py) -->
+    <Text>
+      <GUID>2146012801</GUID>
+      <Text>UI Test Farmer Tint</Text>
+    </Text>
+    <Text>
+      <GUID>2146012802</GUID>
+      <Text>Recolor skin generated by the skin workshop.</Text>
+    </Text>
   </ModOp>
+
+
+
+<ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>2146012819</GUID>
+      <Text>CP Test Skin 3</Text>
+    </Text>
+    <Text>
+      <GUID>2146012820</GUID>
+      <Text>copypaste test</Text>
+    </Text>
+  </ModOp>
+<ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>2146012822</GUID>
+      <Text>Terrace Generic Test</Text>
+    </Text>
+    <Text>
+      <GUID>2146012823</GUID>
+      <Text>Atlas cut/paste skin: regions recombined from different residence atlases.</Text>
+    </Text>
+  </ModOp>
+
+  
+
+
+
+<ModOp Type="add" Path="/TextExport/Texts">
+    <!-- restored texts accidentally dropped with test-skin ModOp removal -->
+<Text>
+      <GUID>2146012832</GUID>
+      <Text>Diagonal Streets</Text>
+      </Text>
+    <Text>
+      <GUID>2146012906</GUID>
+      <Text>Increase Living Space
+      Provide additional living space to increase your city's population.</Text>
+      </Text>
+</ModOp>
 </ModOps>

@@ -1,0 +1,550 @@
+<ModOps>
+  <!-- # Tier 2: Diagonal Worker Residence - Family-Separated Building Assets -->
+  
+  <!-- diagonalx2 family -->
+  <ModOp Type="addNextSibling" GUID="1010344">
+    <Asset>
+      <BaseAssetGUID>1010344</BaseAssetGUID>
+      <Values>
+        <Standard>
+          <GUID>2146009402</GUID>
+          <Name>Diagonal Worker - diagonalx2</Name>
+          <IconFilename>data/ui/jakob/icon_workers_x2_diag.png</IconFilename>
+          <InfoDescription>2146008424</InfoDescription>
+        </Standard>
+        <Locked>
+          <DefaultLockedState>0</DefaultLockedState>
+        </Locked>
+        <Blocking>
+          <DeletePropsRadius>1</DeletePropsRadius>
+          <HidePropsRadius>1</HidePropsRadius>
+          <RemovePropsRadius>1</RemovePropsRadius>
+        </Blocking>
+        <Building>
+          <BuildModeRandomRotation>90</BuildModeRandomRotation>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+          <BuildingCategoryName>2146008426</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <PickingAsset>2146009402</PickingAsset>
+          <InfluencedByNeighbors>
+            <Item>
+              <Building>0</Building>
+            </Item>
+          </InfluencedByNeighbors>
+        </Building>
+        <Constructable>
+          <ConstructionMenuIcon>2146009402</ConstructionMenuIcon>
+        </Constructable>
+        <Upgradable>
+          <NextGUID>2146008403</NextGUID>
+        </Upgradable>
+        <Object>
+          <Variations>
+            <Item><Filename>data/jakob/diagonal-workers/t2diagsmallA.cfg</Filename></Item>
+            <Item><Filename>data/jakob/diagonal-workers/t2diagsmallB.cfg</Filename></Item>
+            <Item><Filename>data/jakob/diagonal-workers/t2diagsmallC.cfg</Filename></Item>
+            <Item><Filename>data/jakob/diagonal-workers/t2diagsmallD.cfg</Filename></Item>
+            <Item><Filename>data/jakob/diagonal-workers/t2diagsmallE.cfg</Filename></Item>
+          </Variations>
+        <Skins>
+            <SkinList>
+              <Item><SkinAssetGuid>2146009304</SkinAssetGuid></Item>
+              <Item><SkinAssetGuid>2146009305</SkinAssetGuid></Item>
+              <Item><SkinAssetGuid>2146009306</SkinAssetGuid></Item>
+              <Item><SkinAssetGuid>2146009307</SkinAssetGuid></Item>
+              <Item><SkinAssetGuid>2146009900</SkinAssetGuid></Item>
+              <Item><SkinAssetGuid>2146009901</SkinAssetGuid></Item>
+            </SkinList>
+          </Skins>
+        </Object>
+        <FloorStackOwner>
+          <UpgradeTargetGUID>2146008501</UpgradeTargetGUID>
+          <AddFloorCost>
+            <Item>
+              <Ingredient>1010017</Ingredient>
+              <Amount>500</Amount>
+            </Item>
+            <Item>
+              <Ingredient>1010196</Ingredient>
+              <Amount>3</Amount>
+            </Item>
+            <Item>
+              <Ingredient>1010205</Ingredient>
+              <Amount>2</Amount>
+            </Item>
+            <Item>
+              <Ingredient>1010218</Ingredient>
+              <Amount>1</Amount>
+            </Item>
+            <Item>
+              <Ingredient>1010207</Ingredient>
+              <Amount>1</Amount>
+            </Item>
+          </AddFloorCost>
+        </FloorStackOwner>
+        <Audio />
+              <Residence7>
+          <!-- allow upgrade without a full house of residents (matches pre-split working combined buildings) -->
+          <ResidentsRequiredForUpgrade>0</ResidentsRequiredForUpgrade>
+        </Residence7>
+</Values>
+    </Asset>
+  </ModOp>
+  
+  <!-- diagonal_diagonal family -->
+  <ModOp Type="addNextSibling" GUID="1010344">
+    
+  </ModOp>
+  
+  <!-- diagonal_narrow family -->
+  <ModOp Type="addNextSibling" GUID="1010344">
+    <Asset>
+      <BaseAssetGUID>1010344</BaseAssetGUID>
+      <Values>
+        <Standard>
+          <GUID>2146008602</GUID>
+          <Name>Diagonal Worker - diagonal_narrow</Name>
+          <IconFilename>data/ui/jakob/icon_workers_narrow_diag.png</IconFilename>
+          <InfoDescription>2146008424</InfoDescription>
+        </Standard>
+        <Locked>
+          <DefaultLockedState>0</DefaultLockedState>
+        </Locked>
+        <Blocking>
+          <DeletePropsRadius>1</DeletePropsRadius>
+          <HidePropsRadius>1</HidePropsRadius>
+          <RemovePropsRadius>1</RemovePropsRadius>
+        </Blocking>
+        <Building>
+          <BuildModeRandomRotation>90</BuildModeRandomRotation>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+          <BuildingCategoryName>2146008426</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <PickingAsset>2146008602</PickingAsset>
+          <InfluencedByNeighbors>
+            <Item>
+              <Building>0</Building>
+            </Item>
+          </InfluencedByNeighbors>
+        </Building>
+        <Constructable>
+          <ConstructionMenuIcon>2146008602</ConstructionMenuIcon>
+        </Constructable>
+        <Upgradable>
+          <NextGUID>2146008603</NextGUID>
+        </Upgradable>
+        <Object>
+          <Variations>
+            <Item><Filename>data/jakob/diagonal-workers/diagonal_narrow.cfg</Filename></Item>
+          
+            <Item><Filename>data/jakob/diagonal-workers/diagonal_narrow2.cfg</Filename></Item>
+          <Item><Filename>data/jakob/diagonal-workers/diagonal_wide.cfg</Filename></Item><Item><Filename>data/jakob/diagonal-workers/diagonal_wide2.cfg</Filename></Item></Variations>
+        </Object>
+        <FloorStackOwner>
+          <UpgradeTargetGUID>2146008501</UpgradeTargetGUID>
+          <AddFloorCost>
+            <Item>
+              <Ingredient>1010017</Ingredient>
+              <Amount>500</Amount>
+            </Item>
+            <Item>
+              <Ingredient>1010196</Ingredient>
+              <Amount>3</Amount>
+            </Item>
+            <Item>
+              <Ingredient>1010205</Ingredient>
+              <Amount>2</Amount>
+            </Item>
+            <Item>
+              <Ingredient>1010218</Ingredient>
+              <Amount>1</Amount>
+            </Item>
+            <Item>
+              <Ingredient>1010207</Ingredient>
+              <Amount>1</Amount>
+            </Item>
+          </AddFloorCost>
+        </FloorStackOwner>
+        <Audio />
+              <Residence7>
+          <!-- allow upgrade without a full house of residents (matches pre-split working combined buildings) -->
+          <ResidentsRequiredForUpgrade>0</ResidentsRequiredForUpgrade>
+        </Residence7>
+</Values>
+    </Asset>
+  </ModOp>
+  
+    
+  <!-- diagonal_wide family -->
+  <ModOp Type="addNextSibling" GUID="1010344">
+    
+  </ModOp>
+  
+    
+  <!-- endpiece family -->
+  <ModOp Type="addNextSibling" GUID="1010344">
+    <Asset>
+      <BaseAssetGUID>1010344</BaseAssetGUID>
+      <Values>
+        <Standard>
+          <GUID>2146009002</GUID>
+          <Name>Diagonal Worker - endpiece</Name>
+          <IconFilename>data/ui/jakob/icon_diagonal_endpiece.png</IconFilename>
+          <InfoDescription>2146008424</InfoDescription>
+        </Standard>
+        <Locked>
+          <DefaultLockedState>0</DefaultLockedState>
+        </Locked>
+        <Blocking>
+          <DeletePropsRadius>1</DeletePropsRadius>
+          <HidePropsRadius>1</HidePropsRadius>
+          <RemovePropsRadius>1</RemovePropsRadius>
+        </Blocking>
+        <Building>
+          <BuildModeRandomRotation>90</BuildModeRandomRotation>
+          <SecondPartyRelevant>0</SecondPartyRelevant>
+          <BuildingCategoryName>2146008426</BuildingCategoryName>
+          <AssociatedRegions>Moderate</AssociatedRegions>
+          <PickingAsset>2146009002</PickingAsset>
+          <InfluencedByNeighbors>
+            <Item>
+              <Building>0</Building>
+            </Item>
+          </InfluencedByNeighbors>
+        </Building>
+        <Constructable>
+          <ConstructionMenuIcon>2146009002</ConstructionMenuIcon>
+        </Constructable>
+        <Upgradable>
+          <NextGUID>2146009003</NextGUID>
+        </Upgradable>
+        <Object>
+          <Variations>
+            <Item><Filename>data/jakob/diagonal-workers/endpiece.cfg</Filename></Item>
+          </Variations>
+        </Object>
+        <FloorStackOwner>
+          <UpgradeTargetGUID>0</UpgradeTargetGUID>
+        </FloorStackOwner>
+        <Audio />
+      </Values>
+    </Asset>
+<Asset>
+          <Template>Skin</Template>
+          <Values>
+            <Standard>
+              <GUID>2146009304</GUID>
+              <Name>Worker Estate Skin 1</Name>
+              <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier02_brick.png</IconFilename>
+            </Standard>
+            <Skin>
+              <SkinName>728</SkinName>
+              <SkinDescription>729</SkinDescription>
+              <SkinVariations>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009304/estate01.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009304/estate02.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009304/estate03.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009304/estate04.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009304/estate04.cfg</FileName>
+                </Item>
+              </SkinVariations>
+              <SkinCategoryDescription>5757</SkinCategoryDescription>
+            </Skin>
+            <Locked>
+              <DefaultLockedState>0</DefaultLockedState>
+              <Scope>Account</Scope>
+              <VisibleWhenLocked>1</VisibleWhenLocked>
+            </Locked>
+            <Text />
+          </Values>
+        </Asset>
+<Asset>
+          <Template>Skin</Template>
+          <Values>
+            <Standard>
+              <GUID>2146009305</GUID>
+              <Name>Worker Estate Skin 2</Name>
+              <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier02_brick.png</IconFilename>
+            </Standard>
+            <Skin>
+              <SkinName>728</SkinName>
+              <SkinDescription>729</SkinDescription>
+              <SkinVariations>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009305/estate01.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009305/estate02.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009305/estate03.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009305/estate04.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009305/estate04.cfg</FileName>
+                </Item>
+              </SkinVariations>
+              <SkinCategoryDescription>5757</SkinCategoryDescription>
+            </Skin>
+            <Locked>
+              <DefaultLockedState>0</DefaultLockedState>
+              <Scope>Account</Scope>
+              <VisibleWhenLocked>1</VisibleWhenLocked>
+            </Locked>
+            <Text />
+          </Values>
+        </Asset>
+<Asset>
+          <Template>Skin</Template>
+          <Values>
+            <Standard>
+              <GUID>2146009306</GUID>
+              <Name>Worker Estate Skin 3</Name>
+              <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier02_brick.png</IconFilename>
+            </Standard>
+            <Skin>
+              <SkinName>728</SkinName>
+              <SkinDescription>729</SkinDescription>
+              <SkinVariations>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009306/estate01.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009306/estate02.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009306/estate03.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009306/estate04.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009306/estate04.cfg</FileName>
+                </Item>
+              </SkinVariations>
+              <SkinCategoryDescription>5757</SkinCategoryDescription>
+            </Skin>
+            <Locked>
+              <DefaultLockedState>0</DefaultLockedState>
+              <Scope>Account</Scope>
+              <VisibleWhenLocked>1</VisibleWhenLocked>
+            </Locked>
+            <Text />
+          </Values>
+        </Asset>
+<Asset>
+          <Template>Skin</Template>
+          <Values>
+            <Standard>
+              <GUID>2146009307</GUID>
+              <Name>Worker Estate Skin 4</Name>
+              <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier02_brick.png</IconFilename>
+            </Standard>
+            <Skin>
+              <SkinName>728</SkinName>
+              <SkinDescription>729</SkinDescription>
+              <SkinVariations>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009307/estate01.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009307/estate02.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009307/estate03.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009307/estate04.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009307/estate04.cfg</FileName>
+                </Item>
+              </SkinVariations>
+              <SkinCategoryDescription>5757</SkinCategoryDescription>
+            </Skin>
+            <Locked>
+              <DefaultLockedState>0</DefaultLockedState>
+              <Scope>Account</Scope>
+              <VisibleWhenLocked>1</VisibleWhenLocked>
+            </Locked>
+            <Text />
+          </Values>
+        </Asset>
+<Asset>
+          <Template>Skin</Template>
+          <Values>
+            <Standard>
+              <GUID>2146009308</GUID>
+              <Name>Worker Estate Skin 5</Name>
+              <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier02_brick.png</IconFilename>
+            </Standard>
+            <Skin>
+              <SkinName>728</SkinName>
+              <SkinDescription>729</SkinDescription>
+              <SkinVariations>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009308/estate01.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009308/estate02.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009308/estate03.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009308/estate04.cfg</FileName>
+                </Item>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009308/estate04.cfg</FileName>
+                </Item>
+              </SkinVariations>
+              <SkinCategoryDescription>5757</SkinCategoryDescription>
+            </Skin>
+            <Locked>
+              <DefaultLockedState>0</DefaultLockedState>
+              <Scope>Account</Scope>
+              <VisibleWhenLocked>1</VisibleWhenLocked>
+            </Locked>
+            <Text />
+          </Values>
+        </Asset>
+  <Asset>
+          <Template>Skin</Template>
+          <Values>
+            <Standard>
+              <GUID>2146009900</GUID>
+              <Name>Worker Estate Mix A (skin03 walls)</Name>
+              <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier02_brick.png</IconFilename>
+            </Standard>
+            <Skin>
+              <SkinName>2146009950</SkinName>
+              <SkinDescription>2146009951</SkinDescription>
+              <SkinVariations>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009900/estate01.cfg</FileName>
+                </Item>
+<Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009306/estate02.cfg</FileName>
+                </Item>
+<Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009306/estate03.cfg</FileName>
+                </Item>
+<Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009306/estate04.cfg</FileName>
+                </Item>
+<Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009306/estate04.cfg</FileName>
+                </Item>
+              </SkinVariations>
+              <SkinCategoryDescription>5757</SkinCategoryDescription>
+            </Skin>
+            <Locked>
+              <DefaultLockedState>0</DefaultLockedState>
+              <Scope>Account</Scope>
+              <VisibleWhenLocked>1</VisibleWhenLocked>
+            </Locked>
+            <Text />
+          </Values>
+        </Asset>
+<Asset>
+          <Template>Skin</Template>
+          <Values>
+            <Standard>
+              <GUID>2146009901</GUID>
+              <Name>Worker Estate Mix C (skin03 body + brickwall)</Name>
+              <IconFilename>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc06/icon_tier02_brick.png</IconFilename>
+            </Standard>
+            <Skin>
+              <SkinName>2146009952</SkinName>
+              <SkinDescription>2146009953</SkinDescription>
+              <SkinVariations>
+                <Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009901/estate01.cfg</FileName>
+                </Item>
+<Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009306/estate02.cfg</FileName>
+                </Item>
+<Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009306/estate03.cfg</FileName>
+                </Item>
+<Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009306/estate04.cfg</FileName>
+                </Item>
+<Item>
+                  <FileName>data/jakob/diagonal-workers/skins/2146009306/estate04.cfg</FileName>
+                </Item>
+              </SkinVariations>
+              <SkinCategoryDescription>5757</SkinCategoryDescription>
+            </Skin>
+            <Locked>
+              <DefaultLockedState>0</DefaultLockedState>
+              <Scope>Account</Scope>
+              <VisibleWhenLocked>1</VisibleWhenLocked>
+            </Locked>
+            <Text />
+          </Values>
+        </Asset>
+</ModOp>
+  
+  <!-- # Feedback / Neighbor / Upgrade registration -->
+  <Group>
+    <!-- add neighbor influences for all Worker families -->
+    <ModOp Type="add" GUID="1010344,1010344" Path="/Values/Building/InfluencedByNeighbors" AllowNoMatch="1">
+      <Item>
+        <Building>2146009402</Building>
+      </Item>
+      
+      <Item>
+        <Building>2146008602</Building>
+      </Item>
+      
+      <Item>
+        <Building>2146009002</Building>
+      </Item>
+    </ModOp>
+    <!-- add spawn feedback for all Worker families -->
+    <ModOp Type="add" GUID="2001091" Path="/Values/FeedbackBuildingGroup/Buildings">
+      <Item>
+        <Building>2146009402</Building>
+      </Item>
+      
+      <Item>
+        <Building>2146008602</Building>
+      </Item>
+      
+      <Item>
+        <Building>2146009002</Building>
+      </Item>
+    </ModOp>
+    <!-- add to neighbor feature for upgrade -->
+    <ModOp Type="add" GUID="7233"
+      Path="/Values/ResidenceUpgradeFeature/BuildingsExcludedFromDefaultVariationRule">
+      <Item>
+        <Building>2146009402</Building>
+      </Item>
+      
+      <Item>
+        <Building>2146008602</Building>
+      </Item>
+      
+      <Item>
+        <Building>2146009002</Building>
+      </Item>
+    </ModOp>
+  </Group>
+
+
+
+
+</ModOps>
