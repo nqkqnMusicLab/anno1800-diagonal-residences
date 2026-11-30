@@ -53,7 +53,7 @@ mod with ours, not run both (90 shared GUIDs + a duplicated `shared-pools-and-de
 
 
 ## For the  merge
-- We kept **our ModID** (`diagonal_residences_extended`) for now; you can switch any time
+- kept **our ModID** (`diagonal_residences_extended`) for now; you can switch any time
 - GUID schemes differ (your `200100xxxx`/`15000xxxxx` vs our registered
   `2146xxxxx`) — coexisting is fine inside one mod, but any future
   re-release under your ID needs the mapping sorted (see → "GUID divergence").
